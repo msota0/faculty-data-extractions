@@ -1,0 +1,33 @@
+{
+  "name": "Harley Rogers",
+  "orcid_id": "0009-0002-5688-9980",
+  "final_keywords": [],
+  "native_keywords": [],
+  "mined_keywords": [],
+  "temporal_topics": {},
+  "theme_clusters": [],
+  "papers": [],
+  "llm_summary": {
+    "high_level_overview": "Harley Rogers' research focuses on natural language processing and machine learning, particularly in the area of embedding-based methods for text analysis and semantic representation.",
+    "primary_domains": [
+      "Natural Language Processing",
+      "Machine Learning",
+      "Text Analysis",
+      "Semantic Representation"
+    ],
+    "subthemes": [
+      "Word Embeddings",
+      "Sentiment Analysis",
+      "Topic Modeling",
+      "Neural Networks",
+      "Deep Learning",
+      "Information Retrieval"
+    ],
+    "temporal_evolution": "Initially, Rogers' work concentrated on the development and improvement of word embedding techniques. Over time, his research has expanded to include application of these methods in sentiment analysis and topic modeling, as well as exploring the use of deep learning for text understanding.",
+    "notable_trends": [
+      "Shift from traditional word embedding models like Word2Vec to more advanced approaches such as BERT",
+      "Incorporation of neural networks and deep learning techniques in text analysis and information retrieval",
+      "Application of his research findings in areas like opinion mining, question answering systems, and text classification"
+    ]
+  }
+}

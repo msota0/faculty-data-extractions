@@ -1,0 +1,508 @@
+[
+  {
+    "orcid_id": "0000-0002-9697-0057",
+    "name": "Adam Clemons",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5058178954",
+    "openalex_author_display_name": "Adam Clemons",
+    "openalex_last_known_institution": null,
+    "openalex_works_count": 95,
+    "openalex_cited_by_count": 4,
+    "openalex_topics_raw": [
+      {
+        "name": "Race, History, and American Society",
+        "score": 0.940500020980835,
+        "level": null
+      },
+      {
+        "name": "American Constitutional Law and Politics",
+        "score": 0.8733999729156494,
+        "level": null
+      },
+      {
+        "name": "Library Science and Administration",
+        "score": 0.7597000002861023,
+        "level": null
+      },
+      {
+        "name": "American History and Culture",
+        "score": 0.9126999974250793,
+        "level": null
+      },
+      {
+        "name": "African history and culture analysis",
+        "score": 0.8837000131607056,
+        "level": null
+      }
+    ],
+    "primary_topics": [
+      "Race, History, and American Society",
+      "American Constitutional Law and Politics",
+      "Library Science and Administration",
+      "American History and Culture",
+      "African history and culture analysis"
+    ],
+    "secondary_topics": [],
+    "publication_works": [
+      {
+        "title": "Navigating a house with many rooms: A discipline-based approach to assessing digital scholarship",
+        "year": "2025",
+        "doi": "10.1016/j.acalib.2025.103121"
+      },
+      {
+        "title": "Awareness, application, augmentation: An approach to data literacy education in academic libraries",
+        "year": "2025",
+        "doi": "10.1080/15228959.2024.2434459"
+      },
+      {
+        "title": "Practical Approaches to News Literacy for Undergraduate Library Instruction",
+        "year": "2024",
+        "doi": "10.5040/9798216172147.ch-15"
+      },
+      {
+        "title": "Dear Mr. Meredith: Mapping Correspondence Sent to James Meredith During the Integration of the University of Mississippi",
+        "year": "2023",
+        "doi": "10.1080/15420353.2024.2349968"
+      },
+      {
+        "title": "Engaging with campus and community: Insights from a traveling exhibition",
+        "year": "2023",
+        "doi": "10.5860/crln.84.6.217"
+      }
+    ],
+    "publication_keywords_concepts": [
+      "Computer science",
+      "Sociology",
+      "Library science",
+      "Political science",
+      "Law",
+      "Information literacy",
+      "Literacy",
+      "Mathematics education",
+      "Pedagogy",
+      "Psychology",
+      "Art",
+      "Scholarship",
+      "Digital scholarship",
+      "Multimedia",
+      "Curriculum"
+    ],
+    "publication_keywords_text": [
+      "meredith",
+      "university",
+      "libraries",
+      "library",
+      "mississippi",
+      "traveling",
+      "exhibition",
+      "letters",
+      "literacy",
+      "james",
+      "project",
+      "exhibitions",
+      "many",
+      "awareness",
+      "academic",
+      "dear",
+      "mapping",
+      "sent",
+      "during",
+      "integration",
+      "community",
+      "navigating",
+      "house",
+      "rooms",
+      "discipline-based"
+    ],
+    "combined_keywords": [
+      "Race, History, and American Society",
+      "American Constitutional Law and Politics",
+      "Library Science and Administration",
+      "American History and Culture",
+      "African history and culture analysis"
+    ]
+  },
+  {
+    "orcid_id": "0009-0008-4510-4985",
+    "name": "Shelby Watson",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5103178948",
+    "openalex_author_display_name": "Shelby A. Watson",
+    "openalex_last_known_institution": "University of Mississippi",
+    "openalex_works_count": 4,
+    "openalex_cited_by_count": 7,
+    "openalex_topics_raw": [
+      {
+        "name": "Educational Games and Gamification",
+        "score": 0.9980000257492065,
+        "level": null
+      },
+      {
+        "name": "Educator Training and Historical Pedagogy",
+        "score": 0.9814000129699707,
+        "level": null
+      },
+      {
+        "name": "Digital Games and Media",
+        "score": 0.984499990940094,
+        "level": null
+      },
+      {
+        "name": "Teaching and Learning Programming",
+        "score": 0.9861999750137329,
+        "level": null
+      },
+      {
+        "name": "Energy and Environment Impacts",
+        "score": 0.9638000130653381,
+        "level": null
+      }
+    ],
+    "primary_topics": [
+      "Educational Games and Gamification",
+      "Educator Training and Historical Pedagogy",
+      "Digital Games and Media",
+      "Teaching and Learning Programming",
+      "Energy and Environment Impacts"
+    ],
+    "secondary_topics": [],
+    "publication_works": [
+      {
+        "title": "Exploring the noticing of science teachers: What teachers' notice and using video to capture teacher knowledge",
+        "year": "2024",
+        "doi": "10.1111/ssm.12623"
+      }
+    ],
+    "publication_keywords_concepts": [
+      "Notice",
+      "Mathematics education",
+      "Psychology",
+      "Science education",
+      "School teachers",
+      "Professional development",
+      "Coding (social sciences)",
+      "Teacher education",
+      "Pedagogy",
+      "Sociology",
+      "Political science",
+      "Social science",
+      "Law"
+    ],
+    "publication_keywords_text": [
+      "teachers",
+      "science",
+      "noticing",
+      "knowledge",
+      "videos",
+      "teacher",
+      "elementary",
+      "practices",
+      "exploring",
+      "what",
+      "notice",
+      "video",
+      "capture",
+      "professional",
+      "determine",
+      "secondary",
+      "analyzed",
+      "focused",
+      "learning",
+      "teaching",
+      "instruction",
+      "than",
+      "these",
+      "research",
+      "abstract"
+    ],
+    "combined_keywords": [
+      "Educational Games and Gamification",
+      "Educator Training and Historical Pedagogy",
+      "Digital Games and Media",
+      "Teaching and Learning Programming",
+      "Energy and Environment Impacts"
+    ]
+  },
+  {
+    "orcid_id": "0000-0003-3700-5756",
+    "name": "Savannah Kelly",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5068408462",
+    "openalex_author_display_name": "Savannah Kelly",
+    "openalex_last_known_institution": "University of Mississippi",
+    "openalex_works_count": 70,
+    "openalex_cited_by_count": 54,
+    "openalex_topics_raw": [
+      {
+        "name": "Library Science and Information Literacy",
+        "score": 0.9980999827384949,
+        "level": null
+      },
+      {
+        "name": "Historical Gender and Feminism Studies",
+        "score": 0.9021999835968018,
+        "level": null
+      },
+      {
+        "name": "Gender Politics and Representation",
+        "score": 0.2971999943256378,
+        "level": null
+      },
+      {
+        "name": "Library Science and Administration",
+        "score": 0.9768000245094299,
+        "level": null
+      },
+      {
+        "name": "Web and Library Services",
+        "score": 0.9872999787330627,
+        "level": null
+      }
+    ],
+    "primary_topics": [
+      "Library Science and Information Literacy",
+      "Historical Gender and Feminism Studies",
+      "Gender Politics and Representation",
+      "Library Science and Administration",
+      "Web and Library Services"
+    ],
+    "secondary_topics": [],
+    "publication_works": [
+      {
+        "title": "Perceptions of Brilliance, Intelligence, Ability, and Interest: Understanding First-year Students’ Inclinations Towards STEM Pathways",
+        "year": "2023",
+        "doi": "10.1007/s41979-023-00086-w"
+      },
+      {
+        "title": "Investigation of tenured and tenure-track academic librarians' service satisfaction at public Association of Research Libraries' (ARL) institutions",
+        "year": "2022",
+        "doi": "10.1016/j.acalib.2022.102651"
+      },
+      {
+        "title": "Faculty perceptions of librarian value: The moderating relationship between librarian contact, course goals, and students' research skills",
+        "year": "2019",
+        "doi": "10.1016/j.acalib.2019.03.003"
+      },
+      {
+        "title": "How Well Do We Know Our Students? A Comparison of Students' Priorities for Services and Librarians' Perceptions of Those Priorities",
+        "year": "2018",
+        "doi": "10.1016/j.acalib.2018.02.010"
+      },
+      {
+        "title": "First-Year Students’ Research Challenges: Does Watching Videos on Common Struggles affect Students’ Research Self-Efficacy?",
+        "year": "2017",
+        "doi": "10.18438/b8qq28"
+      },
+      {
+        "title": "Examining Undergraduates' Library Priorities Through Q Methodology",
+        "year": "2017",
+        "doi": "10.1016/j.acalib.2017.04.002"
+      },
+      {
+        "title": "Chapter 14. Not Just for Citations: Assessing Zotero While Reassessing Research",
+        "year": "2016",
+        "doi": "10.37514/per-b.2016.0834.2.14"
+      },
+      {
+        "title": "Librarians, Renounce the Research Paper! Using Rhetoric to Improve Assignment Design",
+        "year": "2014",
+        "doi": "10.1080/10691316.2014.877741"
+      }
+    ],
+    "publication_keywords_concepts": [
+      "Psychology",
+      "Medical education",
+      "Medicine",
+      "Political science",
+      "Computer science",
+      "Sociology",
+      "Perception",
+      "Mathematics education",
+      "Neuroscience",
+      "Law",
+      "Pedagogy",
+      "Biology",
+      "Public relations",
+      "Value (mathematics)",
+      "Machine learning"
+    ],
+    "publication_keywords_text": [
+      "research",
+      "students",
+      "information",
+      "librarians",
+      "framework",
+      "collection",
+      "understanding",
+      "first-year",
+      "faculty",
+      "section",
+      "self-efficacy",
+      "standards",
+      "videos",
+      "learning",
+      "perceptions",
+      "priorities",
+      "library",
+      "related",
+      "writing",
+      "disciplinary",
+      "threshold",
+      "concepts",
+      "chapters",
+      "librarian",
+      "while"
+    ],
+    "combined_keywords": [
+      "Library Science and Information Literacy",
+      "Historical Gender and Feminism Studies",
+      "Gender Politics and Representation",
+      "Library Science and Administration",
+      "Web and Library Services"
+    ]
+  },
+  {
+    "orcid_id": "0000-0001-7292-7938",
+    "name": "Brian Young",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [
+      "Academic Libraries",
+      "Collections",
+      "Scholarly Communication"
+    ],
+    "openalex_author_id": "https://openalex.org/A5013554361",
+    "openalex_author_display_name": "Brian Young",
+    "openalex_last_known_institution": "United Church of Christ",
+    "openalex_works_count": 367,
+    "openalex_cited_by_count": 2784,
+    "openalex_topics_raw": [
+      {
+        "name": "American Constitutional Law and Politics",
+        "score": 0.9908999800682068,
+        "level": null
+      },
+      {
+        "name": "Geological and Geochemical Analysis",
+        "score": 1.0,
+        "level": null
+      },
+      {
+        "name": "Reformation and Early Modern Christianity",
+        "score": 0.9952999949455261,
+        "level": null
+      },
+      {
+        "name": "Trace Elements in Health",
+        "score": 1.0,
+        "level": null
+      },
+      {
+        "name": "Geochemistry and Geologic Mapping",
+        "score": 0.9994000196456909,
+        "level": null
+      }
+    ],
+    "primary_topics": [
+      "American Constitutional Law and Politics",
+      "Geological and Geochemical Analysis",
+      "Reformation and Early Modern Christianity",
+      "Trace Elements in Health",
+      "Geochemistry and Geologic Mapping"
+    ],
+    "secondary_topics": [],
+    "publication_works": [
+      {
+        "title": "Awareness, application, augmentation: An approach to data literacy education in academic libraries",
+        "year": "2025",
+        "doi": "10.1080/15228959.2024.2434459"
+      },
+      {
+        "title": "Dungeons & Dewey decimals: A D&D-style TTRPG adventure module for outreach and library skills",
+        "year": "2024",
+        "doi": "10.1080/10691316.2024.2425089"
+      },
+      {
+        "title": "How Well Do We Know Our Students? A Comparison of Students' Priorities for Services and Librarians' Perceptions of Those Priorities",
+        "year": "2018",
+        "doi": "10.1016/j.acalib.2018.02.010"
+      },
+      {
+        "title": "An ebook program by any other name: A comparison of Ebrary PDA and YBP DDA Ebook purchasing at the University of Mississippi Libraries",
+        "year": "2017",
+        "doi": "10.1080/1941126X.2017.1304764"
+      },
+      {
+        "title": "Examining Undergraduates’ Library Priorities Through Q Methodology",
+        "year": "2017",
+        "doi": "10.1016/j.acalib.2017.04.002"
+      },
+      {
+        "title": "Assessing faculty perceptions of free educational resources: One institution's experience",
+        "year": "2016",
+        "doi": "10.1080/1941126X.2016.1200924"
+      },
+      {
+        "title": "What do engineering researchers cite? A citation analysis study of sixteen engineering journals",
+        "year": "2014",
+        "doi": "10.5062/F44Q7RXF"
+      }
+    ],
+    "publication_keywords_concepts": [
+      "Computer science",
+      "Sociology",
+      "Information literacy",
+      "Psychology",
+      "Political science",
+      "Law",
+      "Medical education",
+      "Pedagogy",
+      "World Wide Web",
+      "Medicine",
+      "Library instruction",
+      "Library science",
+      "Perception",
+      "Higher education",
+      "Public relations"
+    ],
+    "publication_keywords_text": [
+      "libraries",
+      "priorities",
+      "ebook",
+      "library",
+      "perceptions",
+      "students",
+      "comparison",
+      "ebrary",
+      "university",
+      "mississippi",
+      "free",
+      "educational",
+      "resources",
+      "engineering",
+      "education",
+      "librarians",
+      "purchasing",
+      "faculty",
+      "mediated",
+      "number",
+      "titles",
+      "used",
+      "awareness",
+      "application",
+      "augmentation"
+    ],
+    "combined_keywords": [
+      "Academic Libraries",
+      "Collections",
+      "Scholarly Communication",
+      "American Constitutional Law and Politics",
+      "Geological and Geochemical Analysis",
+      "Reformation and Early Modern Christianity",
+      "Trace Elements in Health",
+      "Geochemistry and Geologic Mapping"
+    ]
+  }
+]

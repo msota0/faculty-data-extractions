@@ -1,0 +1,4520 @@
+[
+  {
+    "orcid_id": "0000-0002-9697-0057",
+    "name": "Adam Clemons",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5058178954",
+    "openalex_author_display_name": "Adam Clemons",
+    "openalex_last_known_institution": null,
+    "openalex_works_count": 95,
+    "openalex_cited_by_count": 4,
+    "openalex_topics_raw": [
+      {
+        "name": "Computer science",
+        "score": 23.049772799015045,
+        "level": 0
+      },
+      {
+        "name": "Political science",
+        "score": 15.567667037248611,
+        "level": 0
+      },
+      {
+        "name": "Library science",
+        "score": 13.71714723110199,
+        "level": 1
+      },
+      {
+        "name": "History",
+        "score": 10.045419245958328,
+        "level": 0
+      },
+      {
+        "name": "Business",
+        "score": 7.367078810930252,
+        "level": 0
+      },
+      {
+        "name": "World Wide Web",
+        "score": 6.830683082342148,
+        "level": 1
+      },
+      {
+        "name": "Sociology",
+        "score": 6.314303666353226,
+        "level": 0
+      },
+      {
+        "name": "Data science",
+        "score": 5.088797748088837,
+        "level": 1
+      },
+      {
+        "name": "Contextualization",
+        "score": 4.872531235218048,
+        "level": 3
+      },
+      {
+        "name": "Politics",
+        "score": 4.543168991804123,
+        "level": 2
+      },
+      {
+        "name": "Database",
+        "score": 4.1354900598526,
+        "level": 1
+      },
+      {
+        "name": "Geography",
+        "score": 4.100156366825104,
+        "level": 0
+      },
+      {
+        "name": "Internet privacy",
+        "score": 2.775246411561966,
+        "level": 1
+      },
+      {
+        "name": "Law",
+        "score": 2.579883575439453,
+        "level": 1
+      },
+      {
+        "name": "Art",
+        "score": 2.562749922275543,
+        "level": 0
+      },
+      {
+        "name": "Visual arts",
+        "score": 2.1730544567108154,
+        "level": 1
+      },
+      {
+        "name": "Subject (documents)",
+        "score": 2.126081705093384,
+        "level": 2
+      },
+      {
+        "name": "Rhetoric",
+        "score": 2.035310983657837,
+        "level": 2
+      },
+      {
+        "name": "Public relations",
+        "score": 1.831616997718811,
+        "level": 1
+      },
+      {
+        "name": "Spanish Civil War",
+        "score": 1.8147305250167847,
+        "level": 2
+      },
+      {
+        "name": "Microform",
+        "score": 1.7976375818252563,
+        "level": 2
+      },
+      {
+        "name": "Scholarship",
+        "score": 1.7635678052902222,
+        "level": 2
+      },
+      {
+        "name": "Intellectual property",
+        "score": 1.7431584596633911,
+        "level": 2
+      },
+      {
+        "name": "Engineering",
+        "score": 1.6471607983112335,
+        "level": 0
+      },
+      {
+        "name": "Media studies",
+        "score": 1.6422830522060394,
+        "level": 1
+      },
+      {
+        "name": "Digital scholarship",
+        "score": 1.4856680631637573,
+        "level": 2
+      },
+      {
+        "name": "Information literacy",
+        "score": 1.2391253113746643,
+        "level": 2
+      },
+      {
+        "name": "Information retrieval",
+        "score": 1.1281376779079437,
+        "level": 1
+      },
+      {
+        "name": "Public administration",
+        "score": 1.1142215132713318,
+        "level": 1
+      },
+      {
+        "name": "Statistics",
+        "score": 1.0616104900836945,
+        "level": 1
+      },
+      {
+        "name": "Literacy",
+        "score": 1.0306609272956848,
+        "level": 2
+      },
+      {
+        "name": "Economic Justice",
+        "score": 0.9816527366638184,
+        "level": 2
+      },
+      {
+        "name": "Property (philosophy)",
+        "score": 0.9533599317073822,
+        "level": 2
+      },
+      {
+        "name": "Law and economics",
+        "score": 0.935855895280838,
+        "level": 1
+      },
+      {
+        "name": "Suns in alchemy",
+        "score": 0.8977679014205933,
+        "level": 2
+      },
+      {
+        "name": "Mathematics education",
+        "score": 0.8935684859752655,
+        "level": 1
+      },
+      {
+        "name": "Philosophy",
+        "score": 0.8326530158519745,
+        "level": 0
+      },
+      {
+        "name": "Linguistics",
+        "score": 0.8218191564083099,
+        "level": 1
+      },
+      {
+        "name": "Public domain",
+        "score": 0.8116872310638428,
+        "level": 2
+      },
+      {
+        "name": "Honesty",
+        "score": 0.757872462272644,
+        "level": 2
+      },
+      {
+        "name": "Human sexuality",
+        "score": 0.7441565990447998,
+        "level": 2
+      },
+      {
+        "name": "Curriculum",
+        "score": 0.7210034728050232,
+        "level": 2
+      },
+      {
+        "name": "Middle East",
+        "score": 0.7183210253715515,
+        "level": 2
+      },
+      {
+        "name": "Anthropology",
+        "score": 0.7034072875976562,
+        "level": 1
+      },
+      {
+        "name": "Gender studies",
+        "score": 0.6980423927307129,
+        "level": 1
+      },
+      {
+        "name": "Colonialism",
+        "score": 0.6964490413665771,
+        "level": 2
+      },
+      {
+        "name": "Knight",
+        "score": 0.6749035120010376,
+        "level": 2
+      },
+      {
+        "name": "Public access",
+        "score": 0.673884928226471,
+        "level": 2
+      },
+      {
+        "name": "Government (linguistics)",
+        "score": 0.6586257219314575,
+        "level": 2
+      },
+      {
+        "name": "Natural (archaeology)",
+        "score": 0.5734754800796509,
+        "level": 2
+      },
+      {
+        "name": "Software",
+        "score": 0.5692548155784607,
+        "level": 2
+      },
+      {
+        "name": "East Asia",
+        "score": 0.5428034067153931,
+        "level": 3
+      },
+      {
+        "name": "Key (lock)",
+        "score": 0.538797914981842,
+        "level": 2
+      },
+      {
+        "name": "Latin Americans",
+        "score": 0.536280632019043,
+        "level": 2
+      },
+      {
+        "name": "Digital Archives",
+        "score": 0.5341953635215759,
+        "level": 2
+      },
+      {
+        "name": "Open access publishing",
+        "score": 0.5333917737007141,
+        "level": 2
+      },
+      {
+        "name": "Mathematics",
+        "score": 0.5246535539627075,
+        "level": 0
+      },
+      {
+        "name": "Pedagogy",
+        "score": 0.5136502981185913,
+        "level": 1
+      },
+      {
+        "name": "Library history",
+        "score": 0.5047591924667358,
+        "level": 2
+      },
+      {
+        "name": "Class (philosophy)",
+        "score": 0.5043789148330688,
+        "level": 2
+      },
+      {
+        "name": "Point (geometry)",
+        "score": 0.4950091242790222,
+        "level": 2
+      },
+      {
+        "name": "Intangible property",
+        "score": 0.4923051595687866,
+        "level": 3
+      },
+      {
+        "name": "Subject access",
+        "score": 0.491458535194397,
+        "level": 3
+      },
+      {
+        "name": "Digital library",
+        "score": 0.48449012637138367,
+        "level": 3
+      },
+      {
+        "name": "Journalism",
+        "score": 0.4810802638530731,
+        "level": 2
+      },
+      {
+        "name": "Exploratory data analysis",
+        "score": 0.47496458888053894,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 0.4687816798686981,
+        "level": 0
+      },
+      {
+        "name": "Movement (music)",
+        "score": 0.45745813846588135,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 0.44586336612701416,
+        "level": 0
+      },
+      {
+        "name": "Statistical analysis",
+        "score": 0.4445638358592987,
+        "level": 2
+      },
+      {
+        "name": "National library",
+        "score": 0.44367244839668274,
+        "level": 2
+      },
+      {
+        "name": "Expanded access",
+        "score": 0.4350847005844116,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.4337821304798126,
+        "level": 2
+      },
+      {
+        "name": "Diaspora",
+        "score": 0.4298173189163208,
+        "level": 2
+      },
+      {
+        "name": "Architectural engineering",
+        "score": 0.4260202944278717,
+        "level": 1
+      },
+      {
+        "name": "Publishing",
+        "score": 0.419999897480011,
+        "level": 2
+      },
+      {
+        "name": "Library instruction",
+        "score": 0.41701316833496094,
+        "level": 3
+      },
+      {
+        "name": "Domain (mathematical analysis)",
+        "score": 0.41268062591552734,
+        "level": 2
+      },
+      {
+        "name": "Archaeology",
+        "score": 0.38105952739715576,
+        "level": 1
+      },
+      {
+        "name": "Art history",
+        "score": 0.36379125714302063,
+        "level": 1
+      },
+      {
+        "name": "Medical education",
+        "score": 0.35660988092422485,
+        "level": 1
+      },
+      {
+        "name": "Economics",
+        "score": 0.348208487033844,
+        "level": 0
+      },
+      {
+        "name": "Aeronautics",
+        "score": 0.3389964699745178,
+        "level": 1
+      },
+      {
+        "name": "Meteorology",
+        "score": 0.3343714475631714,
+        "level": 1
+      },
+      {
+        "name": "Engineering ethics",
+        "score": 0.3317983150482178,
+        "level": 1
+      },
+      {
+        "name": "Environmental science",
+        "score": 0.3266371488571167,
+        "level": 0
+      },
+      {
+        "name": "Data mining",
+        "score": 0.32540416717529297,
+        "level": 1
+      },
+      {
+        "name": "Advertising",
+        "score": 0.32426172494888306,
+        "level": 1
+      },
+      {
+        "name": "Multimedia",
+        "score": 0.32418590784072876,
+        "level": 1
+      },
+      {
+        "name": "China",
+        "score": 0.27636831998825073,
+        "level": 2
+      },
+      {
+        "name": "Programming language",
+        "score": 0.2585436701774597,
+        "level": 1
+      },
+      {
+        "name": "Epistemology",
+        "score": 0.17150995135307312,
+        "level": 1
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.14438104629516602,
+        "level": 1
+      },
+      {
+        "name": "Aesthetics",
+        "score": 0.12724536657333374,
+        "level": 1
+      },
+      {
+        "name": "Physics",
+        "score": 0.10081574320793152,
+        "level": 0
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.0733412504196167,
+        "level": 1
+      },
+      {
+        "name": "Poetry",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Literature",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Mathematical analysis",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Interpretation (philosophy)",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Optoelectronics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Computer security",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Geometry",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Astronomy",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Oncology",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "primary_topics": [
+      "Computer science",
+      "Political science",
+      "Library science",
+      "History",
+      "Business"
+    ],
+    "secondary_topics": [
+      "World Wide Web",
+      "Sociology",
+      "Data science",
+      "Contextualization",
+      "Politics",
+      "Database",
+      "Geography",
+      "Internet privacy",
+      "Law",
+      "Art"
+    ],
+    "combined_keywords": [
+      "Computer science",
+      "Political science",
+      "Library science",
+      "History",
+      "Business",
+      "World Wide Web",
+      "Sociology",
+      "Data science",
+      "Contextualization",
+      "Politics",
+      "Database",
+      "Geography",
+      "Internet privacy",
+      "Law",
+      "Art"
+    ]
+  },
+  {
+    "orcid_id": "0009-0008-4510-4985",
+    "name": "Shelby Watson",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5103178948",
+    "openalex_author_display_name": "Shelby A. Watson",
+    "openalex_last_known_institution": null,
+    "openalex_works_count": 4,
+    "openalex_cited_by_count": 7,
+    "openalex_topics_raw": [
+      {
+        "name": "Professional development",
+        "score": 1.0392513275146484,
+        "level": 2
+      },
+      {
+        "name": "Psychology",
+        "score": 1.019835501909256,
+        "level": 0
+      },
+      {
+        "name": "Pedagogy",
+        "score": 0.8845873177051544,
+        "level": 1
+      },
+      {
+        "name": "Outreach",
+        "score": 0.8529270887374878,
+        "level": 2
+      },
+      {
+        "name": "Adventure",
+        "score": 0.8452389240264893,
+        "level": 2
+      },
+      {
+        "name": "Watson",
+        "score": 0.7989831566810608,
+        "level": 2
+      },
+      {
+        "name": "Notice",
+        "score": 0.7614831924438477,
+        "level": 2
+      },
+      {
+        "name": "Continuing professional development",
+        "score": 0.7334477305412292,
+        "level": 3
+      },
+      {
+        "name": "Mathematics education",
+        "score": 0.6998364925384521,
+        "level": 1
+      },
+      {
+        "name": "Sociology",
+        "score": 0.6580225825309753,
+        "level": 0
+      },
+      {
+        "name": "Political science",
+        "score": 0.5852808654308319,
+        "level": 0
+      },
+      {
+        "name": "Computer science",
+        "score": 0.5763644874095917,
+        "level": 0
+      },
+      {
+        "name": "Style (visual arts)",
+        "score": 0.5730937719345093,
+        "level": 2
+      },
+      {
+        "name": "Science education",
+        "score": 0.5351586937904358,
+        "level": 2
+      },
+      {
+        "name": "South carolina",
+        "score": 0.5197591185569763,
+        "level": 2
+      },
+      {
+        "name": "School teachers",
+        "score": 0.49950265884399414,
+        "level": 2
+      },
+      {
+        "name": "Graduate education",
+        "score": 0.48800626397132874,
+        "level": 2
+      },
+      {
+        "name": "Coding (social sciences)",
+        "score": 0.4840099513530731,
+        "level": 2
+      },
+      {
+        "name": "Continuing education",
+        "score": 0.4641023874282837,
+        "level": 2
+      },
+      {
+        "name": "Biological sciences",
+        "score": 0.4577331840991974,
+        "level": 2
+      },
+      {
+        "name": "Medical education",
+        "score": 0.4481458365917206,
+        "level": 1
+      },
+      {
+        "name": "Center (category theory)",
+        "score": 0.43413305282592773,
+        "level": 2
+      },
+      {
+        "name": "Library science",
+        "score": 0.4335727393627167,
+        "level": 1
+      },
+      {
+        "name": "Teacher education",
+        "score": 0.4286530613899231,
+        "level": 2
+      },
+      {
+        "name": "Graduate students",
+        "score": 0.41732528805732727,
+        "level": 2
+      },
+      {
+        "name": "Library instruction",
+        "score": 0.4159475266933441,
+        "level": 3
+      },
+      {
+        "name": "Multimedia",
+        "score": 0.4034217894077301,
+        "level": 1
+      },
+      {
+        "name": "World Wide Web",
+        "score": 0.3561369776725769,
+        "level": 1
+      },
+      {
+        "name": "Engineering",
+        "score": 0.3552185893058777,
+        "level": 0
+      },
+      {
+        "name": "Medicine",
+        "score": 0.3284936547279358,
+        "level": 0
+      },
+      {
+        "name": "Information literacy",
+        "score": 0.21703627705574036,
+        "level": 2
+      },
+      {
+        "name": "Art",
+        "score": 0.20994433760643005,
+        "level": 0
+      },
+      {
+        "name": "Visual arts",
+        "score": 0.13717591762542725,
+        "level": 1
+      },
+      {
+        "name": "Operating system",
+        "score": 0.10422906279563904,
+        "level": 1
+      },
+      {
+        "name": "Chemistry",
+        "score": 0.10147303342819214,
+        "level": 0
+      },
+      {
+        "name": "Biology",
+        "score": 0.10002890229225159,
+        "level": 0
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.080026775598526,
+        "level": 1
+      },
+      {
+        "name": "Social science",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Law",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Public administration",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Computational biology",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Crystallography",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "primary_topics": [
+      "Professional development",
+      "Psychology",
+      "Pedagogy",
+      "Outreach",
+      "Adventure"
+    ],
+    "secondary_topics": [
+      "Watson",
+      "Notice",
+      "Continuing professional development",
+      "Mathematics education",
+      "Sociology",
+      "Political science",
+      "Computer science",
+      "Style (visual arts)",
+      "Science education",
+      "South carolina"
+    ],
+    "combined_keywords": [
+      "Professional development",
+      "Psychology",
+      "Pedagogy",
+      "Outreach",
+      "Adventure",
+      "Watson",
+      "Notice",
+      "Continuing professional development",
+      "Mathematics education",
+      "Sociology",
+      "Political science",
+      "Computer science",
+      "Style (visual arts)",
+      "Science education",
+      "South carolina"
+    ]
+  },
+  {
+    "orcid_id": "0000-0003-3700-5756",
+    "name": "Savannah Kelly",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [],
+    "openalex_author_id": "https://openalex.org/A5068408462",
+    "openalex_author_display_name": "Savannah Kelly",
+    "openalex_last_known_institution": null,
+    "openalex_works_count": 70,
+    "openalex_cited_by_count": 54,
+    "openalex_topics_raw": [
+      {
+        "name": "Computer science",
+        "score": 20.600056558847427,
+        "level": 0
+      },
+      {
+        "name": "World Wide Web",
+        "score": 11.974363625049591,
+        "level": 1
+      },
+      {
+        "name": "Library science",
+        "score": 10.933114379644394,
+        "level": 1
+      },
+      {
+        "name": "Political science",
+        "score": 7.507567286491394,
+        "level": 0
+      },
+      {
+        "name": "Psychology",
+        "score": 5.937936186790466,
+        "level": 0
+      },
+      {
+        "name": "Business",
+        "score": 5.42996272444725,
+        "level": 0
+      },
+      {
+        "name": "Sociology",
+        "score": 5.101678013801575,
+        "level": 0
+      },
+      {
+        "name": "Interlibrary loan",
+        "score": 3.8510026931762695,
+        "level": 2
+      },
+      {
+        "name": "Gender studies",
+        "score": 3.5777209997177124,
+        "level": 1
+      },
+      {
+        "name": "Information retrieval",
+        "score": 3.537327915430069,
+        "level": 1
+      },
+      {
+        "name": "History",
+        "score": 3.16068497300148,
+        "level": 0
+      },
+      {
+        "name": "Database",
+        "score": 3.119040012359619,
+        "level": 1
+      },
+      {
+        "name": "Data science",
+        "score": 2.8602761328220367,
+        "level": 1
+      },
+      {
+        "name": "Medical education",
+        "score": 2.757225751876831,
+        "level": 1
+      },
+      {
+        "name": "Internet privacy",
+        "score": 2.618584305047989,
+        "level": 1
+      },
+      {
+        "name": "Library catalog",
+        "score": 2.3780634999275208,
+        "level": 2
+      },
+      {
+        "name": "Mathematics education",
+        "score": 2.2803402841091156,
+        "level": 1
+      },
+      {
+        "name": "Higher education",
+        "score": 2.168706864118576,
+        "level": 2
+      },
+      {
+        "name": "Citation",
+        "score": 2.035485804080963,
+        "level": 2
+      },
+      {
+        "name": "Perception",
+        "score": 1.9115784764289856,
+        "level": 2
+      },
+      {
+        "name": "Public relations",
+        "score": 1.8236051499843597,
+        "level": 1
+      },
+      {
+        "name": "Pedagogy",
+        "score": 1.6912989616394043,
+        "level": 1
+      },
+      {
+        "name": "Library instruction",
+        "score": 1.4688118696212769,
+        "level": 3
+      },
+      {
+        "name": "Digital library",
+        "score": 1.3559395372867584,
+        "level": 3
+      },
+      {
+        "name": "Statistics",
+        "score": 1.3559111654758453,
+        "level": 1
+      },
+      {
+        "name": "Workforce",
+        "score": 1.2551934123039246,
+        "level": 2
+      },
+      {
+        "name": "Multimedia",
+        "score": 1.2321960031986237,
+        "level": 1
+      },
+      {
+        "name": "Medicine",
+        "score": 1.2209287881851196,
+        "level": 0
+      },
+      {
+        "name": "Fake news",
+        "score": 1.1850582957267761,
+        "level": 2
+      },
+      {
+        "name": "Service (business)",
+        "score": 1.0789310932159424,
+        "level": 2
+      },
+      {
+        "name": "Value (mathematics)",
+        "score": 1.0361255407333374,
+        "level": 2
+      },
+      {
+        "name": "Geography",
+        "score": 0.964335709810257,
+        "level": 0
+      },
+      {
+        "name": "Statistics education",
+        "score": 0.9431158304214478,
+        "level": 2
+      },
+      {
+        "name": "Blues",
+        "score": 0.9205891489982605,
+        "level": 2
+      },
+      {
+        "name": "Scale (ratio)",
+        "score": 0.9051917791366577,
+        "level": 2
+      },
+      {
+        "name": "Primary (astronomy)",
+        "score": 0.8914266228675842,
+        "level": 2
+      },
+      {
+        "name": "Pride",
+        "score": 0.8893800973892212,
+        "level": 2
+      },
+      {
+        "name": "Intersectionality",
+        "score": 0.849163293838501,
+        "level": 2
+      },
+      {
+        "name": "Wonder",
+        "score": 0.804850697517395,
+        "level": 2
+      },
+      {
+        "name": "Rhetorical question",
+        "score": 0.7839136719703674,
+        "level": 2
+      },
+      {
+        "name": "Recreation",
+        "score": 0.7802711725234985,
+        "level": 2
+      },
+      {
+        "name": "Art",
+        "score": 0.7657332718372345,
+        "level": 0
+      },
+      {
+        "name": "Scope (computer science)",
+        "score": 0.7561842203140259,
+        "level": 2
+      },
+      {
+        "name": "Rhetoric",
+        "score": 0.7496322393417358,
+        "level": 2
+      },
+      {
+        "name": "Applied psychology",
+        "score": 0.7256331145763397,
+        "level": 1
+      },
+      {
+        "name": "Social psychology",
+        "score": 0.718630462884903,
+        "level": 1
+      },
+      {
+        "name": "Mathematics",
+        "score": 0.7173638939857483,
+        "level": 0
+      },
+      {
+        "name": "Context (archaeology)",
+        "score": 0.7012068033218384,
+        "level": 2
+      },
+      {
+        "name": "Coping (psychology)",
+        "score": 0.691374659538269,
+        "level": 2
+      },
+      {
+        "name": "Relevance (law)",
+        "score": 0.6877289414405823,
+        "level": 2
+      },
+      {
+        "name": "Girl",
+        "score": 0.674153745174408,
+        "level": 2
+      },
+      {
+        "name": "Natural (archaeology)",
+        "score": 0.6601648926734924,
+        "level": 2
+      },
+      {
+        "name": "Extant taxon",
+        "score": 0.6578660607337952,
+        "level": 2
+      },
+      {
+        "name": "Session (web analytics)",
+        "score": 0.6349411010742188,
+        "level": 2
+      },
+      {
+        "name": "CLARITY",
+        "score": 0.6206673979759216,
+        "level": 2
+      },
+      {
+        "name": "Property (philosophy)",
+        "score": 0.6121059060096741,
+        "level": 2
+      },
+      {
+        "name": "Null hypothesis",
+        "score": 0.6093019247055054,
+        "level": 2
+      },
+      {
+        "name": "Work (physics)",
+        "score": 0.5927204489707947,
+        "level": 2
+      },
+      {
+        "name": "Law",
+        "score": 0.5858705341815948,
+        "level": 1
+      },
+      {
+        "name": "Information literacy",
+        "score": 0.5739201307296753,
+        "level": 2
+      },
+      {
+        "name": "Cold war",
+        "score": 0.5619877576828003,
+        "level": 3
+      },
+      {
+        "name": "Affect (linguistics)",
+        "score": 0.5378109812736511,
+        "level": 2
+      },
+      {
+        "name": "Ethnic group",
+        "score": 0.527691125869751,
+        "level": 2
+      },
+      {
+        "name": "Resource (disambiguation)",
+        "score": 0.527283251285553,
+        "level": 2
+      },
+      {
+        "name": "Need to know",
+        "score": 0.523411750793457,
+        "level": 2
+      },
+      {
+        "name": "Self-efficacy",
+        "score": 0.514951765537262,
+        "level": 2
+      },
+      {
+        "name": "Process (computing)",
+        "score": 0.5141370892524719,
+        "level": 2
+      },
+      {
+        "name": "Stress (linguistics)",
+        "score": 0.5088956356048584,
+        "level": 2
+      },
+      {
+        "name": "Set (abstract data type)",
+        "score": 0.5012373924255371,
+        "level": 2
+      },
+      {
+        "name": "Selection (genetic algorithm)",
+        "score": 0.5006673336029053,
+        "level": 2
+      },
+      {
+        "name": "Transgender",
+        "score": 0.5004479885101318,
+        "level": 2
+      },
+      {
+        "name": "Counselor education",
+        "score": 0.49737098813056946,
+        "level": 3
+      },
+      {
+        "name": "Population",
+        "score": 0.495730996131897,
+        "level": 2
+      },
+      {
+        "name": "Qualitative research",
+        "score": 0.49045202136039734,
+        "level": 2
+      },
+      {
+        "name": "Advertising",
+        "score": 0.4863065183162689,
+        "level": 1
+      },
+      {
+        "name": "Style (visual arts)",
+        "score": 0.4862197935581207,
+        "level": 2
+      },
+      {
+        "name": "Project commissioning",
+        "score": 0.4792651832103729,
+        "level": 3
+      },
+      {
+        "name": "Identity (music)",
+        "score": 0.4790728986263275,
+        "level": 2
+      },
+      {
+        "name": "Public service",
+        "score": 0.46934640407562256,
+        "level": 2
+      },
+      {
+        "name": "Library classification",
+        "score": 0.45663267374038696,
+        "level": 2
+      },
+      {
+        "name": "Sample (material)",
+        "score": 0.4559690058231354,
+        "level": 2
+      },
+      {
+        "name": "Stem cell",
+        "score": 0.4518442153930664,
+        "level": 2
+      },
+      {
+        "name": "Painting",
+        "score": 0.4495658576488495,
+        "level": 2
+      },
+      {
+        "name": "Transition (genetics)",
+        "score": 0.44713470339775085,
+        "level": 3
+      },
+      {
+        "name": "Function (biology)",
+        "score": 0.4403479993343353,
+        "level": 2
+      },
+      {
+        "name": "Environmental planning",
+        "score": 0.4373128116130829,
+        "level": 1
+      },
+      {
+        "name": "Academic library",
+        "score": 0.43545907735824585,
+        "level": 2
+      },
+      {
+        "name": "Intervention (counseling)",
+        "score": 0.4341164231300354,
+        "level": 2
+      },
+      {
+        "name": "Column (typography)",
+        "score": 0.4332903027534485,
+        "level": 3
+      },
+      {
+        "name": "User Friendly",
+        "score": 0.4275316298007965,
+        "level": 2
+      },
+      {
+        "name": "Library automation",
+        "score": 0.41882598400115967,
+        "level": 2
+      },
+      {
+        "name": "Media studies",
+        "score": 0.38925468921661377,
+        "level": 1
+      },
+      {
+        "name": "Developmental psychology",
+        "score": 0.3824544847011566,
+        "level": 1
+      },
+      {
+        "name": "Publishing",
+        "score": 0.36933308839797974,
+        "level": 2
+      },
+      {
+        "name": "Environmental resource management",
+        "score": 0.36285388469696045,
+        "level": 1
+      },
+      {
+        "name": "Cartography",
+        "score": 0.34888774156570435,
+        "level": 1
+      },
+      {
+        "name": "Computer security",
+        "score": 0.33729565143585205,
+        "level": 1
+      },
+      {
+        "name": "Visual arts",
+        "score": 0.31837815046310425,
+        "level": 1
+      },
+      {
+        "name": "Engineering",
+        "score": 0.21246874332427979,
+        "level": 0
+      },
+      {
+        "name": "Psychiatry",
+        "score": 0.17628070712089539,
+        "level": 1
+      },
+      {
+        "name": "Archaeology",
+        "score": 0.17001405358314514,
+        "level": 1
+      },
+      {
+        "name": "Biology",
+        "score": 0.16799461841583252,
+        "level": 0
+      },
+      {
+        "name": "Art history",
+        "score": 0.14647525548934937,
+        "level": 1
+      },
+      {
+        "name": "Marketing",
+        "score": 0.13090237975120544,
+        "level": 1
+      },
+      {
+        "name": "Environmental science",
+        "score": 0.127947598695755,
+        "level": 0
+      },
+      {
+        "name": "Linguistics",
+        "score": 0.11925497651100159,
+        "level": 1
+      },
+      {
+        "name": "Social science",
+        "score": 0.10418641567230225,
+        "level": 1
+      },
+      {
+        "name": "Epistemology",
+        "score": 0.10224694013595581,
+        "level": 1
+      },
+      {
+        "name": "Literature",
+        "score": 0.09565120935440063,
+        "level": 1
+      },
+      {
+        "name": "Politics",
+        "score": 0.09025347232818604,
+        "level": 2
+      },
+      {
+        "name": "Communication",
+        "score": 0.08532962203025818,
+        "level": 1
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 0.07305511832237244,
+        "level": 1
+      },
+      {
+        "name": "Philosophy",
+        "score": 0.06449496746063232,
+        "level": 0
+      },
+      {
+        "name": "Programming language",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Neuroscience",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Evolutionary biology",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Environmental health",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Frame (networking)",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Telecommunications",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Genetics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Biochemistry",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Acoustics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Chemistry",
+        "score": 0.0,
+        "level": 0
+      },
+      {
+        "name": "Anthropology",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Chromatography",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Physics",
+        "score": 0.0,
+        "level": 0
+      },
+      {
+        "name": "Gene",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Computer network",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Poetry",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Astronomy",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Operating system",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Mechanical engineering",
+        "score": 0.0,
+        "level": 1
+      }
+    ],
+    "primary_topics": [
+      "Computer science",
+      "World Wide Web",
+      "Library science",
+      "Political science",
+      "Psychology"
+    ],
+    "secondary_topics": [
+      "Business",
+      "Sociology",
+      "Interlibrary loan",
+      "Gender studies",
+      "Information retrieval",
+      "History",
+      "Database",
+      "Data science",
+      "Medical education",
+      "Internet privacy"
+    ],
+    "combined_keywords": [
+      "Computer science",
+      "World Wide Web",
+      "Library science",
+      "Political science",
+      "Psychology",
+      "Business",
+      "Sociology",
+      "Interlibrary loan",
+      "Gender studies",
+      "Information retrieval",
+      "History",
+      "Database",
+      "Data science",
+      "Medical education",
+      "Internet privacy"
+    ]
+  },
+  {
+    "orcid_id": "0000-0001-7292-7938",
+    "name": "Brian Young",
+    "current_employment": "University of Mississippi",
+    "orcid_keywords": [
+      "Academic Libraries",
+      "Collections",
+      "Scholarly Communication"
+    ],
+    "openalex_author_id": "https://openalex.org/A5013554361",
+    "openalex_author_display_name": "Brian Young",
+    "openalex_last_known_institution": null,
+    "openalex_works_count": 367,
+    "openalex_cited_by_count": 2784,
+    "openalex_topics_raw": [
+      {
+        "name": "Computer science",
+        "score": 57.3891481757164,
+        "level": 0
+      },
+      {
+        "name": "History",
+        "score": 44.249464988708496,
+        "level": 0
+      },
+      {
+        "name": "Political science",
+        "score": 28.854462027549744,
+        "level": 0
+      },
+      {
+        "name": "Library science",
+        "score": 27.03462105989456,
+        "level": 1
+      },
+      {
+        "name": "Geology",
+        "score": 26.430489718914032,
+        "level": 0
+      },
+      {
+        "name": "Art",
+        "score": 25.229576885700226,
+        "level": 0
+      },
+      {
+        "name": "Philosophy",
+        "score": 20.169874042272568,
+        "level": 0
+      },
+      {
+        "name": "Sociology",
+        "score": 19.834739208221436,
+        "level": 0
+      },
+      {
+        "name": "Writ",
+        "score": 19.61722368001938,
+        "level": 2
+      },
+      {
+        "name": "World Wide Web",
+        "score": 17.963790953159332,
+        "level": 1
+      },
+      {
+        "name": "Politics",
+        "score": 17.07479616999626,
+        "level": 2
+      },
+      {
+        "name": "Law",
+        "score": 14.360616773366928,
+        "level": 1
+      },
+      {
+        "name": "Classics",
+        "score": 13.025722563266754,
+        "level": 1
+      },
+      {
+        "name": "Art history",
+        "score": 11.984723389148712,
+        "level": 1
+      },
+      {
+        "name": "Spring (device)",
+        "score": 11.948350191116333,
+        "level": 2
+      },
+      {
+        "name": "Chemistry",
+        "score": 11.268614381551743,
+        "level": 0
+      },
+      {
+        "name": "Copper",
+        "score": 10.965095818042755,
+        "level": 2
+      },
+      {
+        "name": "Literature",
+        "score": 10.561169296503067,
+        "level": 1
+      },
+      {
+        "name": "Engineering",
+        "score": 10.378068774938583,
+        "level": 0
+      },
+      {
+        "name": "Geochemistry",
+        "score": 9.983558237552643,
+        "level": 1
+      },
+      {
+        "name": "Enlightenment",
+        "score": 9.940758168697357,
+        "level": 2
+      },
+      {
+        "name": "Geography",
+        "score": 8.962767004966736,
+        "level": 0
+      },
+      {
+        "name": "Business",
+        "score": 8.613801717758179,
+        "level": 0
+      },
+      {
+        "name": "Archaeology",
+        "score": 8.320502877235413,
+        "level": 1
+      },
+      {
+        "name": "Intellectual history",
+        "score": 8.046984493732452,
+        "level": 2
+      },
+      {
+        "name": "Zinc",
+        "score": 7.575291961431503,
+        "level": 2
+      },
+      {
+        "name": "Database",
+        "score": 7.5238620936870575,
+        "level": 1
+      },
+      {
+        "name": "Metallothionein",
+        "score": 7.375160813331604,
+        "level": 3
+      },
+      {
+        "name": "Religious studies",
+        "score": 6.7796721160411835,
+        "level": 1
+      },
+      {
+        "name": "Media studies",
+        "score": 6.708954334259033,
+        "level": 1
+      },
+      {
+        "name": "Theology",
+        "score": 6.130514919757843,
+        "level": 1
+      },
+      {
+        "name": "Psychology",
+        "score": 6.118643820285797,
+        "level": 0
+      },
+      {
+        "name": "Epistemology",
+        "score": 5.364696443080902,
+        "level": 1
+      },
+      {
+        "name": "Information retrieval",
+        "score": 5.17118975520134,
+        "level": 1
+      },
+      {
+        "name": "Mineralization (soil science)",
+        "score": 5.16463029384613,
+        "level": 3
+      },
+      {
+        "name": "Content (measure theory)",
+        "score": 4.965867668390274,
+        "level": 2
+      },
+      {
+        "name": "Romance",
+        "score": 4.965134680271149,
+        "level": 2
+      },
+      {
+        "name": "Data science",
+        "score": 4.682915955781937,
+        "level": 1
+      },
+      {
+        "name": "Internal medicine",
+        "score": 4.521935999393463,
+        "level": 1
+      },
+      {
+        "name": "Bibliography",
+        "score": 4.430092215538025,
+        "level": 2
+      },
+      {
+        "name": "Biochemistry",
+        "score": 4.401059538125992,
+        "level": 1
+      },
+      {
+        "name": "Protestantism",
+        "score": 4.396124720573425,
+        "level": 2
+      },
+      {
+        "name": "Mining engineering",
+        "score": 4.293565809726715,
+        "level": 1
+      },
+      {
+        "name": "Historiography",
+        "score": 4.219709932804108,
+        "level": 2
+      },
+      {
+        "name": "Endocrinology",
+        "score": 4.203546106815338,
+        "level": 1
+      },
+      {
+        "name": "Composition (language)",
+        "score": 4.113906502723694,
+        "level": 2
+      },
+      {
+        "name": "Mineralogy",
+        "score": 4.061005890369415,
+        "level": 1
+      },
+      {
+        "name": "Mathematics education",
+        "score": 4.0057467222213745,
+        "level": 1
+      },
+      {
+        "name": "Metabolism",
+        "score": 3.8516435623168945,
+        "level": 2
+      },
+      {
+        "name": "Citation",
+        "score": 3.8469807505607605,
+        "level": 2
+      },
+      {
+        "name": "Barbarism",
+        "score": 3.663946270942688,
+        "level": 3
+      },
+      {
+        "name": "Poetry",
+        "score": 3.6389159560203552,
+        "level": 2
+      },
+      {
+        "name": "Scholarship",
+        "score": 3.638587772846222,
+        "level": 2
+      },
+      {
+        "name": "Aesthetics",
+        "score": 3.4599316120147705,
+        "level": 1
+      },
+      {
+        "name": "Metadata",
+        "score": 3.3878360390663147,
+        "level": 2
+      },
+      {
+        "name": "Medicine",
+        "score": 3.1973800361156464,
+        "level": 0
+      },
+      {
+        "name": "Data management",
+        "score": 3.079789787530899,
+        "level": 2
+      },
+      {
+        "name": "Medical education",
+        "score": 3.0630994737148285,
+        "level": 1
+      },
+      {
+        "name": "Empire",
+        "score": 3.00531730055809,
+        "level": 2
+      },
+      {
+        "name": "Subject (documents)",
+        "score": 2.9434777796268463,
+        "level": 2
+      },
+      {
+        "name": "German",
+        "score": 2.9098549485206604,
+        "level": 2
+      },
+      {
+        "name": "Relation (database)",
+        "score": 2.909266173839569,
+        "level": 2
+      },
+      {
+        "name": "Mathematics",
+        "score": 2.8643934428691864,
+        "level": 0
+      },
+      {
+        "name": "Biology",
+        "score": 2.789860635995865,
+        "level": 0
+      },
+      {
+        "name": "Kidney",
+        "score": 2.772194117307663,
+        "level": 2
+      },
+      {
+        "name": "Christianity",
+        "score": 2.763908863067627,
+        "level": 2
+      },
+      {
+        "name": "Polity",
+        "score": 2.7286230325698853,
+        "level": 3
+      },
+      {
+        "name": "Index (typography)",
+        "score": 2.7277946770191193,
+        "level": 2
+      },
+      {
+        "name": "Multimedia",
+        "score": 2.7179246842861176,
+        "level": 1
+      },
+      {
+        "name": "Social science",
+        "score": 2.658274292945862,
+        "level": 1
+      },
+      {
+        "name": "Volume (thermodynamics)",
+        "score": 2.606224298477173,
+        "level": 2
+      },
+      {
+        "name": "Institution",
+        "score": 2.578422635793686,
+        "level": 2
+      },
+      {
+        "name": "Timeline",
+        "score": 2.5135542154312134,
+        "level": 2
+      },
+      {
+        "name": "Field (mathematics)",
+        "score": 2.490456074476242,
+        "level": 2
+      },
+      {
+        "name": "Visual arts",
+        "score": 2.459547907114029,
+        "level": 1
+      },
+      {
+        "name": "Gender studies",
+        "score": 2.455293595790863,
+        "level": 1
+      },
+      {
+        "name": "Galena",
+        "score": 2.4054479598999023,
+        "level": 4
+      },
+      {
+        "name": "Physics",
+        "score": 2.386696934700012,
+        "level": 0
+      },
+      {
+        "name": "Chronology",
+        "score": 2.3698290586471558,
+        "level": 2
+      },
+      {
+        "name": "Pyrite",
+        "score": 2.369735836982727,
+        "level": 2
+      },
+      {
+        "name": "Sill",
+        "score": 2.3563584685325623,
+        "level": 2
+      },
+      {
+        "name": "Sphalerite",
+        "score": 2.321694105863571,
+        "level": 3
+      },
+      {
+        "name": "Cytosol",
+        "score": 2.307097226381302,
+        "level": 3
+      },
+      {
+        "name": "Advertising",
+        "score": 2.2381747663021088,
+        "level": 1
+      },
+      {
+        "name": "Paleontology",
+        "score": 2.22050678730011,
+        "level": 1
+      },
+      {
+        "name": "Ideology",
+        "score": 2.1722999811172485,
+        "level": 3
+      },
+      {
+        "name": "Environmental science",
+        "score": 2.1644590497016907,
+        "level": 0
+      },
+      {
+        "name": "Haven",
+        "score": 2.1419315338134766,
+        "level": 2
+      },
+      {
+        "name": "Humanities",
+        "score": 2.1196457743644714,
+        "level": 1
+      },
+      {
+        "name": "Genealogy",
+        "score": 2.1091850101947784,
+        "level": 1
+      },
+      {
+        "name": "Icon",
+        "score": 2.1034603118896484,
+        "level": 2
+      },
+      {
+        "name": "Petrography",
+        "score": 2.097745716571808,
+        "level": 2
+      },
+      {
+        "name": "Molybdenum",
+        "score": 2.08213073015213,
+        "level": 2
+      },
+      {
+        "name": "Environmental ethics",
+        "score": 2.0747279822826385,
+        "level": 1
+      },
+      {
+        "name": "Carboniferous",
+        "score": 2.008004665374756,
+        "level": 3
+      },
+      {
+        "name": "Orthodoxy",
+        "score": 2.007897734642029,
+        "level": 2
+      },
+      {
+        "name": "Champion",
+        "score": 1.980958878993988,
+        "level": 2
+      },
+      {
+        "name": "Engineering ethics",
+        "score": 1.9593429565429688,
+        "level": 1
+      },
+      {
+        "name": "Ancient history",
+        "score": 1.9480449855327606,
+        "level": 1
+      },
+      {
+        "name": "Perception",
+        "score": 1.917772114276886,
+        "level": 2
+      },
+      {
+        "name": "Vision",
+        "score": 1.901654303073883,
+        "level": 2
+      },
+      {
+        "name": "Ask price",
+        "score": 1.8906421661376953,
+        "level": 2
+      },
+      {
+        "name": "Mysticism",
+        "score": 1.851262390613556,
+        "level": 2
+      },
+      {
+        "name": "Variety (cybernetics)",
+        "score": 1.8122272193431854,
+        "level": 2
+      },
+      {
+        "name": "Seismogram",
+        "score": 1.8112627863883972,
+        "level": 2
+      },
+      {
+        "name": "Reading (process)",
+        "score": 1.803038239479065,
+        "level": 2
+      },
+      {
+        "name": "Computer graphics (images)",
+        "score": 1.7813167572021484,
+        "level": 1
+      },
+      {
+        "name": "Context (archaeology)",
+        "score": 1.7793276906013489,
+        "level": 2
+      },
+      {
+        "name": "Engineering geology",
+        "score": 1.7767819464206696,
+        "level": 4
+      },
+      {
+        "name": "Age of Enlightenment",
+        "score": 1.7715874314308167,
+        "level": 2
+      },
+      {
+        "name": "Presentation (obstetrics)",
+        "score": 1.7351235151290894,
+        "level": 2
+      },
+      {
+        "name": "Social psychology",
+        "score": 1.7269249856472015,
+        "level": 1
+      },
+      {
+        "name": "Historicism",
+        "score": 1.7180224657058716,
+        "level": 2
+      },
+      {
+        "name": "Economic history",
+        "score": 1.7143100798130035,
+        "level": 1
+      },
+      {
+        "name": "Cysteine",
+        "score": 1.6721813678741455,
+        "level": 3
+      },
+      {
+        "name": "Period (music)",
+        "score": 1.6667629182338715,
+        "level": 2
+      },
+      {
+        "name": "Rhetoric",
+        "score": 1.6529704332351685,
+        "level": 2
+      },
+      {
+        "name": "Fluorite",
+        "score": 1.6415907144546509,
+        "level": 2
+      },
+      {
+        "name": "Tungsten",
+        "score": 1.616345226764679,
+        "level": 2
+      },
+      {
+        "name": "Metallurgy",
+        "score": 1.5941263735294342,
+        "level": 1
+      },
+      {
+        "name": "Modernity",
+        "score": 1.5878885388374329,
+        "level": 2
+      },
+      {
+        "name": "Class (philosophy)",
+        "score": 1.5791038572788239,
+        "level": 2
+      },
+      {
+        "name": "Higher education",
+        "score": 1.574763536453247,
+        "level": 2
+      },
+      {
+        "name": "Metal",
+        "score": 1.555417001247406,
+        "level": 2
+      },
+      {
+        "name": "Cadmium",
+        "score": 1.5463954210281372,
+        "level": 2
+      },
+      {
+        "name": "Action (physics)",
+        "score": 1.5369633734226227,
+        "level": 2
+      },
+      {
+        "name": "Seismology",
+        "score": 1.5158196687698364,
+        "level": 1
+      },
+      {
+        "name": "Copper metabolism",
+        "score": 1.4959809482097626,
+        "level": 3
+      },
+      {
+        "name": "Internet privacy",
+        "score": 1.4918460547924042,
+        "level": 1
+      },
+      {
+        "name": "Queen (butterfly)",
+        "score": 1.4797477722167969,
+        "level": 3
+      },
+      {
+        "name": "Criticism",
+        "score": 1.4722591638565063,
+        "level": 2
+      },
+      {
+        "name": "Skepticism",
+        "score": 1.4696410298347473,
+        "level": 2
+      },
+      {
+        "name": "Library instruction",
+        "score": 1.4687224328517914,
+        "level": 3
+      },
+      {
+        "name": "Cover (algebra)",
+        "score": 1.463898777961731,
+        "level": 2
+      },
+      {
+        "name": "Materials science",
+        "score": 1.463764876127243,
+        "level": 0
+      },
+      {
+        "name": "Atheism",
+        "score": 1.4629536867141724,
+        "level": 2
+      },
+      {
+        "name": "Pedagogy",
+        "score": 1.4373144209384918,
+        "level": 1
+      },
+      {
+        "name": "Presupposition",
+        "score": 1.432863473892212,
+        "level": 2
+      },
+      {
+        "name": "Public relations",
+        "score": 1.4196783304214478,
+        "level": 1
+      },
+      {
+        "name": "Resource (disambiguation)",
+        "score": 1.4096397757530212,
+        "level": 2
+      },
+      {
+        "name": "Calibration",
+        "score": 1.3994277715682983,
+        "level": 2
+      },
+      {
+        "name": "Quartz",
+        "score": 1.3890404105186462,
+        "level": 2
+      },
+      {
+        "name": "Pyrrhotite",
+        "score": 1.379438042640686,
+        "level": 3
+      },
+      {
+        "name": "Linguistics",
+        "score": 1.3724015951156616,
+        "level": 1
+      },
+      {
+        "name": "Transition (genetics)",
+        "score": 1.3653699159622192,
+        "level": 3
+      },
+      {
+        "name": "Ceruloplasmin",
+        "score": 1.3479245901107788,
+        "level": 2
+      },
+      {
+        "name": "Graduate students",
+        "score": 1.3423215448856354,
+        "level": 2
+      },
+      {
+        "name": "Sensibility",
+        "score": 1.31759911775589,
+        "level": 2
+      },
+      {
+        "name": "Information literacy",
+        "score": 1.3116084933280945,
+        "level": 2
+      },
+      {
+        "name": "Intrusion",
+        "score": 1.3073723316192627,
+        "level": 2
+      },
+      {
+        "name": "Lead (geology)",
+        "score": 1.301920771598816,
+        "level": 2
+      },
+      {
+        "name": "State (computer science)",
+        "score": 1.293282151222229,
+        "level": 2
+      },
+      {
+        "name": "Artificial intelligence",
+        "score": 1.2646938562393188,
+        "level": 1
+      },
+      {
+        "name": "Popularity",
+        "score": 1.2643033862113953,
+        "level": 2
+      },
+      {
+        "name": "Parallels",
+        "score": 1.2422351241111755,
+        "level": 2
+      },
+      {
+        "name": "Animal science",
+        "score": 1.2205445766448975,
+        "level": 1
+      },
+      {
+        "name": "Soul",
+        "score": 1.219512403011322,
+        "level": 2
+      },
+      {
+        "name": "Inheritance (genetic algorithm)",
+        "score": 1.2026189267635345,
+        "level": 3
+      },
+      {
+        "name": "Style (visual arts)",
+        "score": 1.200596570968628,
+        "level": 2
+      },
+      {
+        "name": "Schema (genetic algorithms)",
+        "score": 1.1962162852287292,
+        "level": 2
+      },
+      {
+        "name": "Bearing (navigation)",
+        "score": 1.1846489906311035,
+        "level": 2
+      },
+      {
+        "name": "Nothing",
+        "score": 1.1519075632095337,
+        "level": 2
+      },
+      {
+        "name": "Political history",
+        "score": 1.1309689283370972,
+        "level": 3
+      },
+      {
+        "name": "Albumin",
+        "score": 1.1251965761184692,
+        "level": 2
+      },
+      {
+        "name": "Opposition (politics)",
+        "score": 1.1173920035362244,
+        "level": 3
+      },
+      {
+        "name": "Metalloprotein",
+        "score": 1.1021364033222198,
+        "level": 3
+      },
+      {
+        "name": "Data element",
+        "score": 1.0952929854393005,
+        "level": 3
+      },
+      {
+        "name": "Biography",
+        "score": 1.0930136442184448,
+        "level": 2
+      },
+      {
+        "name": "Fake news",
+        "score": 1.0728205442428589,
+        "level": 2
+      },
+      {
+        "name": "Chalcopyrite",
+        "score": 1.0665218830108643,
+        "level": 3
+      },
+      {
+        "name": "Code (set theory)",
+        "score": 1.0547344088554382,
+        "level": 3
+      },
+      {
+        "name": "Structural basin",
+        "score": 1.0542530417442322,
+        "level": 2
+      },
+      {
+        "name": "Literacy",
+        "score": 1.052705466747284,
+        "level": 2
+      },
+      {
+        "name": "Enzyme",
+        "score": 1.0408549308776855,
+        "level": 2
+      },
+      {
+        "name": "Metadata management",
+        "score": 1.0395958125591278,
+        "level": 3
+      },
+      {
+        "name": "Copper deficiency",
+        "score": 1.0170671045780182,
+        "level": 3
+      },
+      {
+        "name": "Download",
+        "score": 1.0087222456932068,
+        "level": 2
+      },
+      {
+        "name": "Data collection",
+        "score": 1.0082992911338806,
+        "level": 2
+      },
+      {
+        "name": "Windsor",
+        "score": 0.9958688616752625,
+        "level": 2
+      },
+      {
+        "name": "Heterodoxy",
+        "score": 0.995238721370697,
+        "level": 3
+      },
+      {
+        "name": "The arts",
+        "score": 0.992620587348938,
+        "level": 2
+      },
+      {
+        "name": "Impromptu",
+        "score": 0.9880608916282654,
+        "level": 2
+      },
+      {
+        "name": "Power (physics)",
+        "score": 0.9854619801044464,
+        "level": 2
+      },
+      {
+        "name": "Celibacy",
+        "score": 0.9794405698776245,
+        "level": 2
+      },
+      {
+        "name": "Identity (music)",
+        "score": 0.9726404249668121,
+        "level": 2
+      },
+      {
+        "name": "Ellipse",
+        "score": 0.9710047245025635,
+        "level": 2
+      },
+      {
+        "name": "Batholith",
+        "score": 0.9649628400802612,
+        "level": 3
+      },
+      {
+        "name": "History of ideas",
+        "score": 0.9629007279872894,
+        "level": 2
+      },
+      {
+        "name": "Depiction",
+        "score": 0.9593855738639832,
+        "level": 2
+      },
+      {
+        "name": "Lust",
+        "score": 0.9590456485748291,
+        "level": 2
+      },
+      {
+        "name": "Heresy",
+        "score": 0.9581642150878906,
+        "level": 2
+      },
+      {
+        "name": "Energy (signal processing)",
+        "score": 0.9556607604026794,
+        "level": 2
+      },
+      {
+        "name": "Toleration",
+        "score": 0.9550583362579346,
+        "level": 3
+      },
+      {
+        "name": "Enthusiasm",
+        "score": 0.9501336216926575,
+        "level": 2
+      },
+      {
+        "name": "Banner",
+        "score": 0.9457151889801025,
+        "level": 2
+      },
+      {
+        "name": "Meta Data Services",
+        "score": 0.9445816874504089,
+        "level": 4
+      },
+      {
+        "name": "Philosophy of history",
+        "score": 0.9398968815803528,
+        "level": 2
+      },
+      {
+        "name": "Conscience",
+        "score": 0.9285905361175537,
+        "level": 2
+      },
+      {
+        "name": "Machiavellianism",
+        "score": 0.9234253168106079,
+        "level": 4
+      },
+      {
+        "name": "George (robot)",
+        "score": 0.9229620695114136,
+        "level": 2
+      },
+      {
+        "name": "Selenium",
+        "score": 0.9187034368515015,
+        "level": 2
+      },
+      {
+        "name": "Geospatial metadata",
+        "score": 0.9116936922073364,
+        "level": 5
+      },
+      {
+        "name": "Gibbsite",
+        "score": 0.9096766114234924,
+        "level": 3
+      },
+      {
+        "name": "Sephadex",
+        "score": 0.9092203378677368,
+        "level": 3
+      },
+      {
+        "name": "CONQUEST",
+        "score": 0.9088000655174255,
+        "level": 2
+      },
+      {
+        "name": "Heaven",
+        "score": 0.9083120822906494,
+        "level": 2
+      },
+      {
+        "name": "Social history (medicine)",
+        "score": 0.9062744081020355,
+        "level": 2
+      },
+      {
+        "name": "Principle of legality",
+        "score": 0.9000157117843628,
+        "level": 2
+      },
+      {
+        "name": "World history",
+        "score": 0.898548811674118,
+        "level": 2
+      },
+      {
+        "name": "Purchasing",
+        "score": 0.8948390483856201,
+        "level": 2
+      },
+      {
+        "name": "Bourgeoisie",
+        "score": 0.8926411867141724,
+        "level": 3
+      },
+      {
+        "name": "Nuclear magnetic resonance",
+        "score": 0.8819603621959686,
+        "level": 1
+      },
+      {
+        "name": "Forensic engineering",
+        "score": 0.8817957043647766,
+        "level": 1
+      },
+      {
+        "name": "Lesbian",
+        "score": 0.873892605304718,
+        "level": 2
+      },
+      {
+        "name": "Digitization",
+        "score": 0.8721280694007874,
+        "level": 2
+      },
+      {
+        "name": "Population",
+        "score": 0.8712961077690125,
+        "level": 2
+      },
+      {
+        "name": "Birnessite",
+        "score": 0.8681312799453735,
+        "level": 4
+      },
+      {
+        "name": "Antagonism",
+        "score": 0.861737847328186,
+        "level": 3
+      },
+      {
+        "name": "Section (typography)",
+        "score": 0.8607456684112549,
+        "level": 2
+      },
+      {
+        "name": "Geomorphology",
+        "score": 0.8544983565807343,
+        "level": 1
+      },
+      {
+        "name": "Outreach",
+        "score": 0.8529270887374878,
+        "level": 2
+      },
+      {
+        "name": "Paleogene",
+        "score": 0.8474068641662598,
+        "level": 3
+      },
+      {
+        "name": "Vitality",
+        "score": 0.8469867706298828,
+        "level": 2
+      },
+      {
+        "name": "Adventure",
+        "score": 0.8452389240264893,
+        "level": 2
+      },
+      {
+        "name": "Stuttgart",
+        "score": 0.8440678119659424,
+        "level": 2
+      },
+      {
+        "name": "Antimony",
+        "score": 0.8392465114593506,
+        "level": 2
+      },
+      {
+        "name": "Anhydrite",
+        "score": 0.8391461372375488,
+        "level": 3
+      },
+      {
+        "name": "Flourishing",
+        "score": 0.8384463787078857,
+        "level": 2
+      },
+      {
+        "name": "Sublime",
+        "score": 0.8313499689102173,
+        "level": 2
+      },
+      {
+        "name": "Front cover",
+        "score": 0.8304003477096558,
+        "level": 3
+      },
+      {
+        "name": "Humility",
+        "score": 0.8221117258071899,
+        "level": 2
+      },
+      {
+        "name": "Economics",
+        "score": 0.8191551268100739,
+        "level": 0
+      },
+      {
+        "name": "Pilotage",
+        "score": 0.8173055052757263,
+        "level": 2
+      },
+      {
+        "name": "Foundation (evidence)",
+        "score": 0.8156657814979553,
+        "level": 2
+      },
+      {
+        "name": "Independence (probability theory)",
+        "score": 0.8135912418365479,
+        "level": 2
+      },
+      {
+        "name": "Critical edition",
+        "score": 0.8114585876464844,
+        "level": 2
+      },
+      {
+        "name": "Supergene (geology)",
+        "score": 0.8098044395446777,
+        "level": 3
+      },
+      {
+        "name": "Excursion",
+        "score": 0.8071315884590149,
+        "level": 2
+      },
+      {
+        "name": "Social media",
+        "score": 0.8065119087696075,
+        "level": 2
+      },
+      {
+        "name": "Argument (complex analysis)",
+        "score": 0.8043252229690552,
+        "level": 2
+      },
+      {
+        "name": "Denunciation",
+        "score": 0.7873433828353882,
+        "level": 3
+      },
+      {
+        "name": "Black feminism",
+        "score": 0.7836263179779053,
+        "level": 3
+      },
+      {
+        "name": "Subjectivity",
+        "score": 0.7801734209060669,
+        "level": 2
+      },
+      {
+        "name": "Visual rhetoric",
+        "score": 0.7684972286224365,
+        "level": 3
+      },
+      {
+        "name": "Political philosophy",
+        "score": 0.7673987150192261,
+        "level": 3
+      },
+      {
+        "name": "Surprise",
+        "score": 0.7664135098457336,
+        "level": 2
+      },
+      {
+        "name": "Newcastle upon tyne",
+        "score": 0.7639119625091553,
+        "level": 2
+      },
+      {
+        "name": "Privilege (computing)",
+        "score": 0.7637282013893127,
+        "level": 2
+      },
+      {
+        "name": "Engineering drawing",
+        "score": 0.7617815136909485,
+        "level": 1
+      },
+      {
+        "name": "Critical theory",
+        "score": 0.7612912654876709,
+        "level": 2
+      },
+      {
+        "name": "Host (biology)",
+        "score": 0.7563927173614502,
+        "level": 2
+      },
+      {
+        "name": "Statistics",
+        "score": 0.7562995254993439,
+        "level": 1
+      },
+      {
+        "name": "Amino acid",
+        "score": 0.7551371455192566,
+        "level": 2
+      },
+      {
+        "name": "Secularization",
+        "score": 0.7541559934616089,
+        "level": 2
+      },
+      {
+        "name": "Bridge (graph theory)",
+        "score": 0.7460399866104126,
+        "level": 2
+      },
+      {
+        "name": "Manganese",
+        "score": 0.7446601092815399,
+        "level": 2
+      },
+      {
+        "name": "Civilization",
+        "score": 0.7423384487628937,
+        "level": 2
+      },
+      {
+        "name": "Thio-",
+        "score": 0.7388303279876709,
+        "level": 2
+      },
+      {
+        "name": "Cinnabar",
+        "score": 0.738015353679657,
+        "level": 3
+      },
+      {
+        "name": "Disappointment",
+        "score": 0.7376644611358643,
+        "level": 2
+      },
+      {
+        "name": "Algorithm",
+        "score": 0.7325752973556519,
+        "level": 1
+      },
+      {
+        "name": "Waveform",
+        "score": 0.7284706830978394,
+        "level": 3
+      },
+      {
+        "name": "Curriculum",
+        "score": 0.7210034728050232,
+        "level": 2
+      },
+      {
+        "name": "Circulation (fluid dynamics)",
+        "score": 0.7209401726722717,
+        "level": 2
+      },
+      {
+        "name": "Anthropology",
+        "score": 0.7202916145324707,
+        "level": 1
+      },
+      {
+        "name": "Iodine",
+        "score": 0.7185710668563843,
+        "level": 2
+      },
+      {
+        "name": "Portrait",
+        "score": 0.7156427502632141,
+        "level": 2
+      },
+      {
+        "name": "Ancien regime",
+        "score": 0.714705228805542,
+        "level": 3
+      },
+      {
+        "name": "Orientalism",
+        "score": 0.7138381004333496,
+        "level": 2
+      },
+      {
+        "name": "Anecdote",
+        "score": 0.7114565372467041,
+        "level": 2
+      },
+      {
+        "name": "Snapshot (computer storage)",
+        "score": 0.7073462605476379,
+        "level": 2
+      },
+      {
+        "name": "Elite",
+        "score": 0.7057527303695679,
+        "level": 3
+      },
+      {
+        "name": "Food science",
+        "score": 0.7037546634674072,
+        "level": 1
+      },
+      {
+        "name": "Paragenesis",
+        "score": 0.7034133672714233,
+        "level": 3
+      },
+      {
+        "name": "Operations research",
+        "score": 0.7014177739620209,
+        "level": 1
+      },
+      {
+        "name": "Reputation",
+        "score": 0.6995739936828613,
+        "level": 2
+      },
+      {
+        "name": "Straw",
+        "score": 0.6995002031326294,
+        "level": 2
+      },
+      {
+        "name": "Devonian",
+        "score": 0.6983464956283569,
+        "level": 2
+      },
+      {
+        "name": "Scopus",
+        "score": 0.6977203488349915,
+        "level": 3
+      },
+      {
+        "name": "Course (navigation)",
+        "score": 0.6918560862541199,
+        "level": 2
+      },
+      {
+        "name": "Legitimation",
+        "score": 0.6911410093307495,
+        "level": 3
+      },
+      {
+        "name": "Syllabus",
+        "score": 0.6884346604347229,
+        "level": 2
+      },
+      {
+        "name": "Visual literacy",
+        "score": 0.6879647970199585,
+        "level": 2
+      },
+      {
+        "name": "Confessional",
+        "score": 0.6869240403175354,
+        "level": 3
+      },
+      {
+        "name": "Carving",
+        "score": 0.6834543347358704,
+        "level": 2
+      },
+      {
+        "name": "Agnosticism",
+        "score": 0.681829571723938,
+        "level": 2
+      },
+      {
+        "name": "Magnetite",
+        "score": 0.6811121106147766,
+        "level": 2
+      },
+      {
+        "name": "Witness",
+        "score": 0.6793152093887329,
+        "level": 2
+      },
+      {
+        "name": "Potency",
+        "score": 0.6780305504798889,
+        "level": 3
+      },
+      {
+        "name": "Incentive",
+        "score": 0.6739993691444397,
+        "level": 2
+      },
+      {
+        "name": "Civil code",
+        "score": 0.6739339828491211,
+        "level": 2
+      },
+      {
+        "name": "Reactionary",
+        "score": 0.6730787754058838,
+        "level": 3
+      },
+      {
+        "name": "Britishness",
+        "score": 0.6726977825164795,
+        "level": 3
+      },
+      {
+        "name": "Fluid inclusions",
+        "score": 0.6683944761753082,
+        "level": 3
+      },
+      {
+        "name": "Stereochemistry",
+        "score": 0.667149007320404,
+        "level": 1
+      },
+      {
+        "name": "Catabolism",
+        "score": 0.6644248366355896,
+        "level": 3
+      },
+      {
+        "name": "Telecommunications",
+        "score": 0.6605686843395233,
+        "level": 1
+      },
+      {
+        "name": "Skarn",
+        "score": 0.6581703424453735,
+        "level": 4
+      },
+      {
+        "name": "Seismic energy",
+        "score": 0.652970016002655,
+        "level": 2
+      },
+      {
+        "name": "Canon",
+        "score": 0.6512664556503296,
+        "level": 2
+      },
+      {
+        "name": "Expansive",
+        "score": 0.6463887095451355,
+        "level": 3
+      },
+      {
+        "name": "Open educational resources",
+        "score": 0.6447503566741943,
+        "level": 2
+      },
+      {
+        "name": "Irish",
+        "score": 0.6432717442512512,
+        "level": 2
+      },
+      {
+        "name": "Inference",
+        "score": 0.6402541995048523,
+        "level": 2
+      },
+      {
+        "name": "Arsenopyrite",
+        "score": 0.6379619240760803,
+        "level": 4
+      },
+      {
+        "name": "West coast",
+        "score": 0.6370739936828613,
+        "level": 2
+      },
+      {
+        "name": "Altmetrics",
+        "score": 0.6358409523963928,
+        "level": 2
+      },
+      {
+        "name": "Scrutiny",
+        "score": 0.6348188519477844,
+        "level": 2
+      },
+      {
+        "name": "Citation analysis",
+        "score": 0.6346554160118103,
+        "level": 3
+      },
+      {
+        "name": "Writing assessment",
+        "score": 0.6322821378707886,
+        "level": 2
+      },
+      {
+        "name": "Programming language",
+        "score": 0.6321229934692383,
+        "level": 1
+      },
+      {
+        "name": "Seismic wave",
+        "score": 0.6319197416305542,
+        "level": 2
+      },
+      {
+        "name": "In situ",
+        "score": 0.6318753957748413,
+        "level": 2
+      },
+      {
+        "name": "Machine learning",
+        "score": 0.6291457414627075,
+        "level": 1
+      },
+      {
+        "name": "Hydrothermal circulation",
+        "score": 0.6257498860359192,
+        "level": 2
+      },
+      {
+        "name": "Leucine",
+        "score": 0.6257497072219849,
+        "level": 3
+      },
+      {
+        "name": "Front (military)",
+        "score": 0.6245636940002441,
+        "level": 2
+      },
+      {
+        "name": "Scale (ratio)",
+        "score": 0.6231374740600586,
+        "level": 2
+      },
+      {
+        "name": "Cassiterite",
+        "score": 0.6215868592262268,
+        "level": 3
+      },
+      {
+        "name": "Judgement",
+        "score": 0.6214251518249512,
+        "level": 2
+      },
+      {
+        "name": "Fetus",
+        "score": 0.6190302968025208,
+        "level": 3
+      },
+      {
+        "name": "Calcite",
+        "score": 0.6187252998352051,
+        "level": 2
+      },
+      {
+        "name": "Burrow",
+        "score": 0.6175804138183594,
+        "level": 2
+      },
+      {
+        "name": "Distribution (mathematics)",
+        "score": 0.6084827184677124,
+        "level": 2
+      },
+      {
+        "name": "Near and far field",
+        "score": 0.6036673784255981,
+        "level": 2
+      },
+      {
+        "name": "Vendor",
+        "score": 0.6036573648452759,
+        "level": 2
+      },
+      {
+        "name": "Criminal justice",
+        "score": 0.6035832166671753,
+        "level": 2
+      },
+      {
+        "name": "History of religions",
+        "score": 0.6002498865127563,
+        "level": 2
+      },
+      {
+        "name": "Optical fiber",
+        "score": 0.5979960560798645,
+        "level": 2
+      },
+      {
+        "name": "Antagonist",
+        "score": 0.5976702570915222,
+        "level": 3
+      },
+      {
+        "name": "Size-exclusion chromatography",
+        "score": 0.5947834253311157,
+        "level": 3
+      },
+      {
+        "name": "Ingestion",
+        "score": 0.5928024053573608,
+        "level": 2
+      },
+      {
+        "name": "Dissent",
+        "score": 0.5925864577293396,
+        "level": 3
+      },
+      {
+        "name": "Vocabulary",
+        "score": 0.5905606150627136,
+        "level": 2
+      },
+      {
+        "name": "Order (exchange)",
+        "score": 0.5888307094573975,
+        "level": 2
+      },
+      {
+        "name": "Synthetic seismogram",
+        "score": 0.5881018042564392,
+        "level": 2
+      },
+      {
+        "name": "Monazite",
+        "score": 0.5866643786430359,
+        "level": 3
+      },
+      {
+        "name": "Treaty",
+        "score": 0.5822136402130127,
+        "level": 2
+      },
+      {
+        "name": "Scholarly communication",
+        "score": 0.57857745885849,
+        "level": 3
+      },
+      {
+        "name": "Absorption (acoustics)",
+        "score": 0.5778189897537231,
+        "level": 2
+      },
+      {
+        "name": "Pharmacology",
+        "score": 0.5750402808189392,
+        "level": 1
+      },
+      {
+        "name": "Radar",
+        "score": 0.5704706311225891,
+        "level": 2
+      },
+      {
+        "name": "Source model",
+        "score": 0.5684382915496826,
+        "level": 2
+      },
+      {
+        "name": "Dolostone",
+        "score": 0.5680568814277649,
+        "level": 4
+      },
+      {
+        "name": "Sophistication",
+        "score": 0.5650519728660583,
+        "level": 2
+      },
+      {
+        "name": "Discriminator",
+        "score": 0.5639755725860596,
+        "level": 3
+      },
+      {
+        "name": "Wonder",
+        "score": 0.5631189346313477,
+        "level": 2
+      },
+      {
+        "name": "Home management",
+        "score": 0.5608397126197815,
+        "level": 2
+      },
+      {
+        "name": "3d printer",
+        "score": 0.5603452324867249,
+        "level": 2
+      },
+      {
+        "name": "History of literature",
+        "score": 0.5587911605834961,
+        "level": 2
+      },
+      {
+        "name": "Proton magnetic resonance",
+        "score": 0.5578171014785767,
+        "level": 2
+      },
+      {
+        "name": "Educational resources",
+        "score": 0.5570510029792786,
+        "level": 2
+      },
+      {
+        "name": "Metadata repository",
+        "score": 0.5558168888092041,
+        "level": 3
+      },
+      {
+        "name": "Mediation",
+        "score": 0.5533831715583801,
+        "level": 2
+      },
+      {
+        "name": "Visual culture",
+        "score": 0.550653874874115,
+        "level": 2
+      },
+      {
+        "name": "Terrace (agriculture)",
+        "score": 0.5499517321586609,
+        "level": 2
+      },
+      {
+        "name": "Metric (unit)",
+        "score": 0.5493093729019165,
+        "level": 2
+      },
+      {
+        "name": "Fortification",
+        "score": 0.5482535362243652,
+        "level": 2
+      },
+      {
+        "name": "New england",
+        "score": 0.5459902882575989,
+        "level": 3
+      },
+      {
+        "name": "Chromatography",
+        "score": 0.5450055301189423,
+        "level": 1
+      },
+      {
+        "name": "English Revolution",
+        "score": 0.5437130331993103,
+        "level": 3
+      },
+      {
+        "name": "Plan (archaeology)",
+        "score": 0.5424372553825378,
+        "level": 2
+      },
+      {
+        "name": "Wolframite",
+        "score": 0.5419988632202148,
+        "level": 3
+      },
+      {
+        "name": "Dispersive body waves",
+        "score": 0.5419675707817078,
+        "level": 3
+      },
+      {
+        "name": "Spectral line",
+        "score": 0.5407748818397522,
+        "level": 2
+      },
+      {
+        "name": "Friendship",
+        "score": 0.5405904054641724,
+        "level": 2
+      },
+      {
+        "name": "Path (computing)",
+        "score": 0.5366880893707275,
+        "level": 2
+      },
+      {
+        "name": "Attribution",
+        "score": 0.5339260101318359,
+        "level": 2
+      },
+      {
+        "name": "Artificial neural network",
+        "score": 0.5336962938308716,
+        "level": 2
+      },
+      {
+        "name": "Geodesy",
+        "score": 0.5305697321891785,
+        "level": 1
+      },
+      {
+        "name": "Base metal",
+        "score": 0.5296639800071716,
+        "level": 3
+      },
+      {
+        "name": "Inorganic chemistry",
+        "score": 0.5278277099132538,
+        "level": 1
+      },
+      {
+        "name": "Watchful waiting",
+        "score": 0.5273619294166565,
+        "level": 4
+      },
+      {
+        "name": "Strain energy",
+        "score": 0.5269849300384521,
+        "level": 3
+      },
+      {
+        "name": "Aluminium",
+        "score": 0.5259979963302612,
+        "level": 2
+      },
+      {
+        "name": "Reflexivity",
+        "score": 0.5259732604026794,
+        "level": 2
+      },
+      {
+        "name": "Nucleus",
+        "score": 0.5252246856689453,
+        "level": 2
+      },
+      {
+        "name": "Liberal arts education",
+        "score": 0.5251697897911072,
+        "level": 3
+      },
+      {
+        "name": "Groundwater",
+        "score": 0.5235443115234375,
+        "level": 2
+      },
+      {
+        "name": "Need to know",
+        "score": 0.523411750793457,
+        "level": 2
+      },
+      {
+        "name": "Yield (engineering)",
+        "score": 0.5226380825042725,
+        "level": 2
+      },
+      {
+        "name": "Demography",
+        "score": 0.5219104290008545,
+        "level": 1
+      },
+      {
+        "name": "Construct (python library)",
+        "score": 0.5185649991035461,
+        "level": 2
+      },
+      {
+        "name": "Natural (archaeology)",
+        "score": 0.5185549855232239,
+        "level": 2
+      },
+      {
+        "name": "Black women",
+        "score": 0.5185222327709198,
+        "level": 2
+      },
+      {
+        "name": "Superoxide dismutase",
+        "score": 0.5169733762741089,
+        "level": 3
+      },
+      {
+        "name": "Training (meteorology)",
+        "score": 0.5147461891174316,
+        "level": 2
+      },
+      {
+        "name": "Protein biosynthesis",
+        "score": 0.5141080021858215,
+        "level": 2
+      },
+      {
+        "name": "French revolution",
+        "score": 0.5137253999710083,
+        "level": 3
+      },
+      {
+        "name": "Fiber optic sensor",
+        "score": 0.513659656047821,
+        "level": 3
+      },
+      {
+        "name": "Swift",
+        "score": 0.5133987665176392,
+        "level": 2
+      },
+      {
+        "name": "Banquet",
+        "score": 0.5102853775024414,
+        "level": 2
+      },
+      {
+        "name": "Layered intrusion",
+        "score": 0.5089561939239502,
+        "level": 3
+      },
+      {
+        "name": "Search engine optimization",
+        "score": 0.5088620185852051,
+        "level": 3
+      },
+      {
+        "name": "Investment (military)",
+        "score": 0.5074595808982849,
+        "level": 3
+      },
+      {
+        "name": "Data management plan",
+        "score": 0.5072593092918396,
+        "level": 3
+      },
+      {
+        "name": "Chlorite",
+        "score": 0.5030342936515808,
+        "level": 3
+      },
+      {
+        "name": "Scottish Enlightenment",
+        "score": 0.5002870559692383,
+        "level": 3
+      },
+      {
+        "name": "Capstone",
+        "score": 0.4991283416748047,
+        "level": 2
+      },
+      {
+        "name": "Engineering research",
+        "score": 0.49859070777893066,
+        "level": 2
+      },
+      {
+        "name": "Persecution",
+        "score": 0.4980485439300537,
+        "level": 3
+      },
+      {
+        "name": "Citizen science",
+        "score": 0.49753621220588684,
+        "level": 2
+      },
+      {
+        "name": "Legal history",
+        "score": 0.4972386658191681,
+        "level": 2
+      },
+      {
+        "name": "Hegemony",
+        "score": 0.4970391094684601,
+        "level": 3
+      },
+      {
+        "name": "Cultural history",
+        "score": 0.4970145523548126,
+        "level": 2
+      },
+      {
+        "name": "Oceanography",
+        "score": 0.4912366271018982,
+        "level": 1
+      },
+      {
+        "name": "Residue (chemistry)",
+        "score": 0.4907775819301605,
+        "level": 2
+      },
+      {
+        "name": "Strain (injury)",
+        "score": 0.49036240577697754,
+        "level": 2
+      },
+      {
+        "name": "3D printing",
+        "score": 0.48765456676483154,
+        "level": 2
+      },
+      {
+        "name": "Space (punctuation)",
+        "score": 0.48745155334472656,
+        "level": 2
+      },
+      {
+        "name": "Library management",
+        "score": 0.4870181679725647,
+        "level": 2
+      },
+      {
+        "name": "Ecosystem",
+        "score": 0.4866417348384857,
+        "level": 2
+      },
+      {
+        "name": "Geological survey",
+        "score": 0.48559778928756714,
+        "level": 2
+      },
+      {
+        "name": "Small intestine",
+        "score": 0.48555561900138855,
+        "level": 2
+      },
+      {
+        "name": "Refugee",
+        "score": 0.4849543571472168,
+        "level": 2
+      },
+      {
+        "name": "Donation",
+        "score": 0.48434245586395264,
+        "level": 2
+      },
+      {
+        "name": "Ordovician",
+        "score": 0.48392564058303833,
+        "level": 2
+      },
+      {
+        "name": "Flesh",
+        "score": 0.48194456100463867,
+        "level": 2
+      },
+      {
+        "name": "Technical writing",
+        "score": 0.48131096363067627,
+        "level": 3
+      },
+      {
+        "name": "Margin (machine learning)",
+        "score": 0.47571852803230286,
+        "level": 2
+      },
+      {
+        "name": "Shear waves",
+        "score": 0.47567954659461975,
+        "level": 3
+      },
+      {
+        "name": "Event (particle physics)",
+        "score": 0.4706534445285797,
+        "level": 2
+      },
+      {
+        "name": "Science and engineering",
+        "score": 0.4703127443790436,
+        "level": 2
+      },
+      {
+        "name": "Humanism",
+        "score": 0.4702642858028412,
+        "level": 2
+      },
+      {
+        "name": "Energy analysis",
+        "score": 0.469078004360199,
+        "level": 3
+      },
+      {
+        "name": "Urine",
+        "score": 0.4669068455696106,
+        "level": 2
+      },
+      {
+        "name": "Facies",
+        "score": 0.466079443693161,
+        "level": 3
+      },
+      {
+        "name": "Urban space",
+        "score": 0.4651679992675781,
+        "level": 2
+      },
+      {
+        "name": "Optics",
+        "score": 0.4642440676689148,
+        "level": 1
+      },
+      {
+        "name": "Collection development",
+        "score": 0.4615846276283264,
+        "level": 2
+      },
+      {
+        "name": "Bioavailability",
+        "score": 0.46152132749557495,
+        "level": 2
+      },
+      {
+        "name": "Report writing",
+        "score": 0.4608108699321747,
+        "level": 2
+      },
+      {
+        "name": "Interactive media",
+        "score": 0.4601894021034241,
+        "level": 2
+      },
+      {
+        "name": "North west",
+        "score": 0.4600837230682373,
+        "level": 2
+      },
+      {
+        "name": "Organic chemistry",
+        "score": 0.45870980620384216,
+        "level": 1
+      },
+      {
+        "name": "Disaster planning",
+        "score": 0.45308366417884827,
+        "level": 4
+      },
+      {
+        "name": "Blood plasma",
+        "score": 0.45168715715408325,
+        "level": 2
+      },
+      {
+        "name": "Toxicity",
+        "score": 0.45092034339904785,
+        "level": 2
+      },
+      {
+        "name": "Colonialism",
+        "score": 0.4501197934150696,
+        "level": 2
+      },
+      {
+        "name": "Gautama Buddha",
+        "score": 0.44996047019958496,
+        "level": 3
+      },
+      {
+        "name": "Renal function",
+        "score": 0.4493010938167572,
+        "level": 2
+      },
+      {
+        "name": "Paleozoic",
+        "score": 0.44580379128456116,
+        "level": 2
+      },
+      {
+        "name": "Nuclear magnetic resonance spectroscopy",
+        "score": 0.4455898404121399,
+        "level": 2
+      },
+      {
+        "name": "Butte",
+        "score": 0.44496914744377136,
+        "level": 2
+      },
+      {
+        "name": "Middle class",
+        "score": 0.44406959414482117,
+        "level": 2
+      },
+      {
+        "name": "Home study",
+        "score": 0.44397684931755066,
+        "level": 2
+      },
+      {
+        "name": "Adversarial system",
+        "score": 0.44188937544822693,
+        "level": 2
+      },
+      {
+        "name": "Fractionation",
+        "score": 0.44071489572525024,
+        "level": 2
+      },
+      {
+        "name": "Open science",
+        "score": 0.43828997015953064,
+        "level": 2
+      },
+      {
+        "name": "Volcanic rock",
+        "score": 0.4374263882637024,
+        "level": 3
+      },
+      {
+        "name": "CONTEST",
+        "score": 0.43712717294692993,
+        "level": 2
+      },
+      {
+        "name": "Spectroscopy",
+        "score": 0.43572166562080383,
+        "level": 2
+      },
+      {
+        "name": "Liberalism",
+        "score": 0.43571019172668457,
+        "level": 3
+      },
+      {
+        "name": "Spanish Civil War",
+        "score": 0.4352726936340332,
+        "level": 2
+      },
+      {
+        "name": "Clay minerals",
+        "score": 0.43349146842956543,
+        "level": 2
+      },
+      {
+        "name": "Postage Stamps",
+        "score": 0.43344953656196594,
+        "level": 2
+      },
+      {
+        "name": "Bismuth",
+        "score": 0.4321024715900421,
+        "level": 2
+      },
+      {
+        "name": "Schedule",
+        "score": 0.4316534399986267,
+        "level": 2
+      },
+      {
+        "name": "Cataclastic rock",
+        "score": 0.4307793378829956,
+        "level": 3
+      },
+      {
+        "name": "Annotated bibliography",
+        "score": 0.43031471967697144,
+        "level": 2
+      },
+      {
+        "name": "Protein degradation",
+        "score": 0.42969179153442383,
+        "level": 2
+      },
+      {
+        "name": "Buckingham",
+        "score": 0.4292585849761963,
+        "level": 2
+      },
+      {
+        "name": "Popular culture",
+        "score": 0.4289146661758423,
+        "level": 2
+      },
+      {
+        "name": "English Reformation",
+        "score": 0.4283996820449829,
+        "level": 3
+      },
+      {
+        "name": "Appeal",
+        "score": 0.4279294013977051,
+        "level": 2
+      },
+      {
+        "name": "Ore genesis",
+        "score": 0.427814781665802,
+        "level": 4
+      },
+      {
+        "name": "Igneous rock",
+        "score": 0.42719462513923645,
+        "level": 2
+      },
+      {
+        "name": "Criminal law",
+        "score": 0.4264468550682068,
+        "level": 2
+      },
+      {
+        "name": "Student life",
+        "score": 0.42600324749946594,
+        "level": 2
+      },
+      {
+        "name": "Literary criticism",
+        "score": 0.4258948266506195,
+        "level": 2
+      },
+      {
+        "name": "The Republic",
+        "score": 0.42567169666290283,
+        "level": 2
+      },
+      {
+        "name": "Academic library",
+        "score": 0.42427781224250793,
+        "level": 2
+      },
+      {
+        "name": "Stibnite",
+        "score": 0.4236394166946411,
+        "level": 4
+      },
+      {
+        "name": "Natural science",
+        "score": 0.42339563369750977,
+        "level": 2
+      },
+      {
+        "name": "In vitro",
+        "score": 0.42325082421302795,
+        "level": 2
+      },
+      {
+        "name": "Copper protein",
+        "score": 0.42257004976272583,
+        "level": 3
+      },
+      {
+        "name": "On board",
+        "score": 0.422049343585968,
+        "level": 2
+      },
+      {
+        "name": "Shear (geology)",
+        "score": 0.4217827618122101,
+        "level": 2
+      },
+      {
+        "name": "Digital library",
+        "score": 0.4206047058105469,
+        "level": 3
+      },
+      {
+        "name": "Computation",
+        "score": 0.4190414249897003,
+        "level": 2
+      },
+      {
+        "name": "History and philosophy of science",
+        "score": 0.4184824526309967,
+        "level": 2
+      },
+      {
+        "name": "Fiber",
+        "score": 0.4182341694831848,
+        "level": 2
+      },
+      {
+        "name": "Lode",
+        "score": 0.4179007411003113,
+        "level": 2
+      },
+      {
+        "name": "License",
+        "score": 0.4177805781364441,
+        "level": 2
+      },
+      {
+        "name": "History of Christianity",
+        "score": 0.4177650213241577,
+        "level": 3
+      },
+      {
+        "name": "Tetrahedrite",
+        "score": 0.4175458550453186,
+        "level": 5
+      },
+      {
+        "name": "Crystallography",
+        "score": 0.417124480009079,
+        "level": 1
+      },
+      {
+        "name": "Political rhetoric",
+        "score": 0.41524362564086914,
+        "level": 3
+      },
+      {
+        "name": "Structured prediction",
+        "score": 0.41501832008361816,
+        "level": 2
+      },
+      {
+        "name": "Molar ratio",
+        "score": 0.41465693712234497,
+        "level": 3
+      },
+      {
+        "name": "Organic search",
+        "score": 0.41354745626449585,
+        "level": 5
+      },
+      {
+        "name": "Construction engineering",
+        "score": 0.41317397356033325,
+        "level": 1
+      },
+      {
+        "name": "Simulated annealing",
+        "score": 0.4129326045513153,
+        "level": 2
+      },
+      {
+        "name": "Intestinal mucosa",
+        "score": 0.4118693172931671,
+        "level": 2
+      },
+      {
+        "name": "Deep learning",
+        "score": 0.41137850284576416,
+        "level": 2
+      },
+      {
+        "name": "Meteorology",
+        "score": 0.39598768949508667,
+        "level": 1
+      },
+      {
+        "name": "Political economy",
+        "score": 0.39176836609840393,
+        "level": 1
+      },
+      {
+        "name": "Law and economics",
+        "score": 0.3902491331100464,
+        "level": 1
+      },
+      {
+        "name": "Nuclear chemistry",
+        "score": 0.37902480363845825,
+        "level": 1
+      },
+      {
+        "name": "Economic geography",
+        "score": 0.37716156244277954,
+        "level": 1
+      },
+      {
+        "name": "Sedimentary rock",
+        "score": 0.37526750564575195,
+        "level": 2
+      },
+      {
+        "name": "Remote sensing",
+        "score": 0.3720944821834564,
+        "level": 1
+      },
+      {
+        "name": "Development economics",
+        "score": 0.35364484786987305,
+        "level": 1
+      },
+      {
+        "name": "Criminology",
+        "score": 0.35211169719696045,
+        "level": 1
+      },
+      {
+        "name": "Carbonate rock",
+        "score": 0.35006392002105713,
+        "level": 3
+      },
+      {
+        "name": "Regional science",
+        "score": 0.3494945764541626,
+        "level": 1
+      },
+      {
+        "name": "Economy",
+        "score": 0.3432828187942505,
+        "level": 1
+      },
+      {
+        "name": "Ecology",
+        "score": 0.33974361419677734,
+        "level": 1
+      },
+      {
+        "name": "Natural language processing",
+        "score": 0.33961886167526245,
+        "level": 1
+      },
+      {
+        "name": "Aeronautics",
+        "score": 0.3362027108669281,
+        "level": 1
+      },
+      {
+        "name": "Earth science",
+        "score": 0.330163836479187,
+        "level": 1
+      },
+      {
+        "name": "Operations management",
+        "score": 0.3224901556968689,
+        "level": 1
+      },
+      {
+        "name": "Electronic engineering",
+        "score": 0.3218027353286743,
+        "level": 1
+      },
+      {
+        "name": "Management",
+        "score": 0.32133108377456665,
+        "level": 1
+      },
+      {
+        "name": "Tectonics",
+        "score": 0.3179338574409485,
+        "level": 2
+      },
+      {
+        "name": "Search engine",
+        "score": 0.31664901971817017,
+        "level": 2
+      },
+      {
+        "name": "Traditional medicine",
+        "score": 0.3004368543624878,
+        "level": 1
+      },
+      {
+        "name": "Mechanical engineering",
+        "score": 0.25490179657936096,
+        "level": 1
+      },
+      {
+        "name": "Marketing",
+        "score": 0.25037580728530884,
+        "level": 1
+      },
+      {
+        "name": "Web search query",
+        "score": 0.2437790036201477,
+        "level": 3
+      },
+      {
+        "name": "Volcano",
+        "score": 0.2416503131389618,
+        "level": 2
+      },
+      {
+        "name": "Thermodynamics",
+        "score": 0.23469537496566772,
+        "level": 1
+      },
+      {
+        "name": "Metasearch engine",
+        "score": 0.22789797186851501,
+        "level": 4
+      },
+      {
+        "name": "Geometry",
+        "score": 0.2217707633972168,
+        "level": 1
+      },
+      {
+        "name": "Tin",
+        "score": 0.21999630331993103,
+        "level": 2
+      },
+      {
+        "name": "Receptor",
+        "score": 0.2143498957157135,
+        "level": 2
+      },
+      {
+        "name": "Pregnancy",
+        "score": 0.2000979483127594,
+        "level": 2
+      },
+      {
+        "name": "Psychoanalysis",
+        "score": 0.16594380140304565,
+        "level": 1
+      },
+      {
+        "name": "Gypsum",
+        "score": 0.16270235180854797,
+        "level": 2
+      },
+      {
+        "name": "Kaolinite",
+        "score": 0.15452468395233154,
+        "level": 2
+      },
+      {
+        "name": "Genetics",
+        "score": 0.15251803398132324,
+        "level": 1
+      },
+      {
+        "name": "Operating system",
+        "score": 0.15157291293144226,
+        "level": 1
+      },
+      {
+        "name": "Physical geography",
+        "score": 0.14983677864074707,
+        "level": 1
+      },
+      {
+        "name": "Theoretical computer science",
+        "score": 0.14629220962524414,
+        "level": 1
+      },
+      {
+        "name": "Poison control",
+        "score": 0.143354594707489,
+        "level": 2
+      },
+      {
+        "name": "MEDLINE",
+        "score": 0.1398199498653412,
+        "level": 2
+      },
+      {
+        "name": "Geotechnical engineering",
+        "score": 0.13517165184020996,
+        "level": 1
+      },
+      {
+        "name": "Soil science",
+        "score": 0.12366431951522827,
+        "level": 1
+      },
+      {
+        "name": "Personality",
+        "score": 0.12272265553474426,
+        "level": 2
+      },
+      {
+        "name": "Psychopathy",
+        "score": 0.12040022015571594,
+        "level": 3
+      },
+      {
+        "name": "Publishing",
+        "score": 0.11487650871276855,
+        "level": 2
+      },
+      {
+        "name": "Neuroscience",
+        "score": 0.1139669120311737,
+        "level": 1
+      },
+      {
+        "name": "Medical emergency",
+        "score": 0.1118212640285492,
+        "level": 1
+      },
+      {
+        "name": "Structural engineering",
+        "score": 0.107449471950531,
+        "level": 1
+      },
+      {
+        "name": "Computer security",
+        "score": 0.10411274433135986,
+        "level": 1
+      },
+      {
+        "name": "Human factors and ergonomics",
+        "score": 0.09610652923583984,
+        "level": 3
+      },
+      {
+        "name": "Cartography",
+        "score": 0.08784151077270508,
+        "level": 1
+      },
+      {
+        "name": "Composite material",
+        "score": 0.08098244667053223,
+        "level": 1
+      },
+      {
+        "name": "Petrology",
+        "score": 0.0677216649055481,
+        "level": 1
+      },
+      {
+        "name": "Metamorphic rock",
+        "score": 0.06620880961418152,
+        "level": 2
+      },
+      {
+        "name": "Zircon",
+        "score": 0.06547316908836365,
+        "level": 2
+      },
+      {
+        "name": "Communication",
+        "score": 0.05545184016227722,
+        "level": 1
+      },
+      {
+        "name": "Mathematical analysis",
+        "score": 0.043366193771362305,
+        "level": 1
+      },
+      {
+        "name": "Combinatorics",
+        "score": 0.04220589995384216,
+        "level": 1
+      },
+      {
+        "name": "Radiology",
+        "score": 0.032034218311309814,
+        "level": 1
+      },
+      {
+        "name": "Pure mathematics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Acoustics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Psychotherapist",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Soil water",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Welding",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Surgery",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Botany",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Set (abstract data type)",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Hymenoptera",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Gene",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Computer network",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Microeconomics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Weathering",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Compressive strength",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Catalysis",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Quantum mechanics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Astronomy",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Hematite",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Buddhism",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Manganese oxide",
+        "score": 0.0,
+        "level": 3
+      },
+      {
+        "name": "Volcanism",
+        "score": 0.0,
+        "level": 3
+      },
+      {
+        "name": "Prostate cancer",
+        "score": 0.0,
+        "level": 3
+      },
+      {
+        "name": "Cancer",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Socioeconomics",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Finance",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Aerospace engineering",
+        "score": 0.0,
+        "level": 1
+      },
+      {
+        "name": "Finite element method",
+        "score": 0.0,
+        "level": 2
+      },
+      {
+        "name": "Detector",
+        "score": 0.0,
+        "level": 2
+      }
+    ],
+    "primary_topics": [
+      "Computer science",
+      "History",
+      "Political science",
+      "Library science",
+      "Geology"
+    ],
+    "secondary_topics": [
+      "Art",
+      "Philosophy",
+      "Sociology",
+      "Writ",
+      "World Wide Web",
+      "Politics",
+      "Law",
+      "Classics",
+      "Art history",
+      "Spring (device)"
+    ],
+    "combined_keywords": [
+      "Academic Libraries",
+      "Collections",
+      "Scholarly Communication",
+      "Computer science",
+      "History",
+      "Political science",
+      "Library science",
+      "Geology",
+      "Art",
+      "Philosophy",
+      "Sociology",
+      "Writ",
+      "World Wide Web",
+      "Politics",
+      "Law",
+      "Classics",
+      "Art history",
+      "Spring (device)"
+    ]
+  }
+]

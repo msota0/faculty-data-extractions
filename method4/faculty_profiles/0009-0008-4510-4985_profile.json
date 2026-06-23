@@ -1,0 +1,186 @@
+{
+  "name": "Shelby Watson",
+  "orcid_id": "0009-0008-4510-4985",
+  "final_keywords": [
+    "school teachers",
+    "political science",
+    "science education",
+    "professional development",
+    "teacher education",
+    "social science",
+    "coding (social sciences)",
+    "law",
+    "mathematics education",
+    "literacy, media, and education",
+    "educational environments and student outcomes",
+    "educator training and historical pedagogy",
+    "psychology",
+    "pedagogy",
+    "sociology",
+    "notice"
+  ],
+  "native_keywords": [
+    "educator training and historical pedagogy",
+    "educational environments and student outcomes",
+    "literacy, media, and education",
+    "notice",
+    "mathematics education",
+    "psychology",
+    "science education",
+    "school teachers",
+    "professional development",
+    "coding (social sciences)",
+    "teacher education",
+    "pedagogy",
+    "sociology",
+    "political science",
+    "social science",
+    "law"
+  ],
+  "mined_keywords": [
+    "teachers",
+    "science",
+    "videos",
+    "science teachers",
+    "noticing",
+    "knowledge",
+    "elementary",
+    "practices",
+    "teacher",
+    "professional",
+    "one",
+    "determine",
+    "secondary",
+    "analyzed",
+    "focused",
+    "learning",
+    "teaching",
+    "between",
+    "instruction",
+    "than",
+    "research",
+    "professional knowledge",
+    "secondary science",
+    "elementary teachers",
+    "secondary science teachers"
+  ],
+  "temporal_topics": {
+    "2020_plus": {
+      "top_keywords": [
+        "educator training and historical pedagogy",
+        "educational environments and student outcomes",
+        "literacy, media, and education",
+        "notice",
+        "mathematics education",
+        "psychology",
+        "science education",
+        "school teachers",
+        "professional development",
+        "coding (social sciences)",
+        "teacher education",
+        "pedagogy",
+        "sociology",
+        "political science",
+        "social science",
+        "law"
+      ],
+      "emerging": [
+        "coding (social sciences)",
+        "educational environments and student outcomes",
+        "educator training and historical pedagogy",
+        "law",
+        "literacy, media, and education",
+        "mathematics education",
+        "notice",
+        "pedagogy",
+        "political science",
+        "professional development",
+        "psychology",
+        "school teachers",
+        "science education",
+        "social science",
+        "sociology",
+        "teacher education"
+      ],
+      "declining": []
+    }
+  },
+  "theme_clusters": [],
+  "citation_graph": {
+    "total_references": 46,
+    "total_cited_by": 6,
+    "per_year": [
+      {
+        "year": 2024,
+        "references": 46,
+        "cited_by": 6
+      }
+    ]
+  },
+  "papers": [
+    {
+      "title": "Exploring the noticing of science teachers: What teachers' notice and using video to capture teacher knowledge",
+      "doi": "10.1111/ssm.12623",
+      "year": 2024,
+      "sources": {
+        "orcid": "148672672",
+        "openalex": "https://openalex.org/W4388933588"
+      },
+      "openalex_topics": [
+        "Educator Training and Historical Pedagogy",
+        "Educational Environments and Student Outcomes",
+        "Literacy, Media, and Education",
+        "Notice",
+        "Mathematics education",
+        "Psychology",
+        "Science education",
+        "School teachers",
+        "Professional development",
+        "Coding (social sciences)",
+        "Teacher education",
+        "Pedagogy",
+        "Sociology",
+        "Political science",
+        "Social science",
+        "Law"
+      ],
+      "openalex_keywords": [
+        "Notice",
+        "Mathematics education",
+        "Psychology",
+        "Science education",
+        "School teachers",
+        "Professional development",
+        "Coding (social sciences)",
+        "Teacher education",
+        "Pedagogy",
+        "Sociology"
+      ],
+      "openalex_cited_by_count": 6
+    }
+  ],
+  "llm_summary": {
+    "high_level_overview": "Shelby Watson's research focuses on the intersection of political science, teacher education, and educational environments, with an emphasis on school teachers' roles in shaping student outcomes in subjects such as mathematics, literacy, and media education. This work also explores historical pedagogy, professional development, and the impact of psychological and sociological factors.",
+    "primary_domains": [
+      "Political Science",
+      "Teacher Education",
+      "Science Education (Mathematics, Literacy, Media)",
+      "Pedagogy",
+      "Psychology",
+      "Sociology"
+    ],
+    "subthemes": [
+      "Educator Training and Historical Pedagogy",
+      "Educational Environments and Student Outcomes",
+      "Professional Development",
+      "Coding (Social Sciences Law)",
+      "Notice (School Teachers' Roles)"
+    ],
+    "temporal_evolution": "Initially focusing on traditional educational topics, Watson's research has evolved to incorporate the emerging field of coding in social sciences and law. The emphasis has shifted towards understanding the impact of educator training, historical pedagogy, and various psychological and sociological factors on student outcomes in diverse educational environments.",
+    "notable_trends": [
+      "Increased focus on coding in social sciences and law",
+      "Exploration of emerging educational environments' impact on students",
+      "Emphasis on educator training, historical pedagogy, and psychological/sociological factors"
+    ]
+  }
+}
